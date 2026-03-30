@@ -1,6 +1,6 @@
-# copilot-python-repl-mcp
+# python-repl-mcp
 
-Stateful local Python REPL MCP server for VS Code / GitHub Copilot.
+Stateful local Python REPL MCP server.
 
 ## What it does
 
@@ -39,22 +39,22 @@ uv pip install .
 ## Run
 
 ```bash
-python -m copilot_python_repl_mcp
+python -m python_repl_mcp
 ```
 
 Or:
 
 ```bash
-copilot-python-repl-mcp
+python-repl-mcp
 ```
 
 Default transport is `streamable-http`.
 
-If you want to run it as a local stdio MCP server for VS Code / Copilot, set `PYTHON_REPL_MCP_TRANSPORT=stdio`.
+If you want to run it as a local stdio MCP server, set `PYTHON_REPL_MCP_TRANSPORT=stdio`.
 
-On Windows, this repo also includes [`copilot-python-repl-mcp.bat`](./copilot-python-repl-mcp.bat). It uses the workspace `.venv`, prepends `src` to `PYTHONPATH` so the package runs without being installed into that venv, and otherwise preserves the package default transport. Set `PYTHON_REPL_MCP_TRANSPORT=stdio` explicitly when using the batch launcher as a stdio MCP server.
+On Windows, this repo also includes [`python-repl-mcp.bat`](./python-repl-mcp.bat). It uses the workspace `.venv`, prepends `src` to `PYTHONPATH` so the package runs without being installed into that venv, and otherwise preserves the package default transport. Set `PYTHON_REPL_MCP_TRANSPORT=stdio` explicitly when using the batch launcher as a stdio MCP server.
 
-## VS Code / Copilot configuration
+## Example MCP client configuration
 
 Add this to your MCP configuration file:
 
@@ -63,7 +63,7 @@ Add this to your MCP configuration file:
   "servers": {
     "pythonRepl": {
       "command": "/absolute/path/to/python",
-      "args": ["-m", "copilot_python_repl_mcp"],
+      "args": ["-m", "python_repl_mcp"],
       "env": {
         "PYTHON_REPL_MCP_TRANSPORT": "stdio"
       }
@@ -78,7 +78,7 @@ If you installed the console script and prefer that form:
 {
   "servers": {
     "pythonRepl": {
-      "command": "/absolute/path/to/copilot-python-repl-mcp",
+      "command": "/absolute/path/to/python-repl-mcp",
       "env": {
         "PYTHON_REPL_MCP_TRANSPORT": "stdio"
       }
@@ -110,7 +110,7 @@ All limits are explicit. Invalid values fail fast at server startup.
 - `PYTHON_REPL_MCP_LOG_LEVEL` default `WARNING`
 - `PYTHON_REPL_MCP_DEBUG_PRINT_LOGS` default `true`
 - `PYTHON_REPL_MCP_DEBUG_PRINT_MAX_CHARS` default `2000`
-- `PYTHON_REPL_MCP_SERVER_NAME` default `copilotPythonRepl`
+- `PYTHON_REPL_MCP_SERVER_NAME` default `pythonRepl`
 - `PYTHON_REPL_MCP_PYTHON_EXECUTABLE` default current interpreter
 - `PYTHON_REPL_MCP_HOST` default `127.0.0.1`
 - `PYTHON_REPL_MCP_PORT` default `8001`
@@ -149,4 +149,4 @@ This project was verified with:
 
 - direct manager tests
 - end-to-end stdio MCP integration tests using the official Python MCP client
-- a clean-venv install smoke test using `python -m copilot_python_repl_mcp`
+- a clean-venv install smoke test using `python -m python_repl_mcp`

@@ -14,7 +14,7 @@ from mcp.client.stdio import stdio_client
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "src"
 VENV_PYTHON = ROOT / ".venv" / "Scripts" / "python.exe"
-BATCH_LAUNCHER = ROOT / "copilot-python-repl-mcp.bat"
+BATCH_LAUNCHER = ROOT / "python-repl-mcp.bat"
 SESSION_ID_PATTERN = re.compile(r"[a-z0-9]{6}")
 
 
@@ -81,7 +81,7 @@ def test_batch_launcher_preserves_default_http_transport():
 async def test_stdio_server_python_and_reset_session():
     params = StdioServerParameters(
         command=str(VENV_PYTHON),
-        args=["-m", "copilot_python_repl_mcp"],
+        args=["-m", "python_repl_mcp"],
         env=_server_env(),
         cwd=str(ROOT),
     )
@@ -168,7 +168,7 @@ async def test_stdio_server_python_and_reset_session():
 async def test_stdio_server_timeout_replaces_non_interruptible_session():
     params = StdioServerParameters(
         command=str(VENV_PYTHON),
-        args=["-m", "copilot_python_repl_mcp"],
+        args=["-m", "python_repl_mcp"],
         env=_server_env(),
         cwd=str(ROOT),
     )

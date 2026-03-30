@@ -122,7 +122,7 @@ class WorkerRuntime:
 
 # Keep argparse separate so tests can reuse the worker module without side effects.
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Worker process for the Copilot Python REPL MCP server")
+    parser = argparse.ArgumentParser(description="Worker process for the Python REPL MCP server")
     parser.add_argument("--host", required=True)
     parser.add_argument("--port", required=True, type=int)
     parser.add_argument("--token", required=True)

@@ -5,8 +5,8 @@ import threading
 import time
 from dataclasses import replace
 
-import copilot_python_repl_mcp.manager as manager_module
-from copilot_python_repl_mcp.manager import SessionManager
+import python_repl_mcp.manager as manager_module
+from python_repl_mcp.manager import SessionManager
 
 
 SESSION_ID_PATTERN = re.compile(r"[a-z0-9]{6}")

@@ -3,9 +3,9 @@ requires = ["setuptools>=69", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "copilot-python-repl-mcp"
+name = "python-repl-mcp"
 version = "1.0.0"
-description = "Stateful Python REPL MCP server for VS Code / Copilot"
+description = "Stateful Python REPL MCP server"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
@@ -17,7 +17,7 @@ authors = [
 ]
 
 [project.scripts]
-copilot-python-repl-mcp = "copilot_python_repl_mcp.server:main"
+python-repl-mcp = "python_repl_mcp.server:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}

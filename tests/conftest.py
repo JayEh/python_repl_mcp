@@ -4,8 +4,8 @@ from dataclasses import replace
 
 import pytest
 
-from copilot_python_repl_mcp.config import load_config
-from copilot_python_repl_mcp.manager import SessionManager
+from python_repl_mcp.config import load_config
+from python_repl_mcp.manager import SessionManager
 
 
 @pytest.fixture()

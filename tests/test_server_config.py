@@ -11,8 +11,8 @@ def test_server_defaults_to_streamable_http(monkeypatch):
     monkeypatch.delenv("PYTHON_REPL_MCP_TOOL_TIMEOUT_SECONDS", raising=False)
     monkeypatch.setenv("PYTHON_REPL_MCP_DEBUG_PRINT_LOGS", "false")
 
-    sys.modules.pop("copilot_python_repl_mcp.server", None)
-    server = importlib.import_module("copilot_python_repl_mcp.server")
+    sys.modules.pop("python_repl_mcp.server", None)
+    server = importlib.import_module("python_repl_mcp.server")
     server = importlib.reload(server)
 
     assert server._CONFIG.transport == "streamable-http"
@@ -30,8 +30,8 @@ def test_server_uses_project_host_port_env(monkeypatch):
     monkeypatch.setenv("PYTHON_REPL_MCP_TOOL_TIMEOUT_SECONDS", "45")
     monkeypatch.setenv("PYTHON_REPL_MCP_DEBUG_PRINT_LOGS", "false")
 
-    sys.modules.pop("copilot_python_repl_mcp.server", None)
-    server = importlib.import_module("copilot_python_repl_mcp.server")
+    sys.modules.pop("python_repl_mcp.server", None)
+    server = importlib.import_module("python_repl_mcp.server")
     server = importlib.reload(server)
 
     assert server._CONFIG.transport == "streamable-http"

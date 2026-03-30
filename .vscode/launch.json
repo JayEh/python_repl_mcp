@@ -8,7 +8,7 @@
             "name": "Python Debugger: MCP REPL",
             "type": "debugpy",
             "request": "launch",
-            "program": "${workspaceFolder}/src/copilot_python_repl_mcp/__main__.py",
+            "program": "${workspaceFolder}/src/python_repl_mcp/__main__.py",
             "purpose": ["debug-in-terminal"],
             "cwd": "${workspaceFolder}",
             "subProcess": false,

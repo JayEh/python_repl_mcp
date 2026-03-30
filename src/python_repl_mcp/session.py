@@ -671,7 +671,7 @@ class SessionHandle:
             self.config.python_executable,
             "-u",
             "-m",
-            "copilot_python_repl_mcp.worker_main",
+            "python_repl_mcp.worker_main",
             "--host",
             str(host),
             "--port",

@@ -18,5 +18,5 @@ if defined PYTHONPATH (
     set "PYTHONPATH=%ROOT%src"
 )
 
-"%VENV_PYTHON%" -u -m copilot_python_repl_mcp %*
+"%VENV_PYTHON%" -u -m python_repl_mcp %*
 exit /b %ERRORLEVEL%

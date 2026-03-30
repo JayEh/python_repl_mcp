@@ -134,7 +134,7 @@ def load_config() -> ServerConfig:
     )
 
     config = ServerConfig(
-        server_name=os.environ.get("PYTHON_REPL_MCP_SERVER_NAME", "copilotPythonRepl"),
+        server_name=os.environ.get("PYTHON_REPL_MCP_SERVER_NAME", "pythonRepl"),
         server_version=__version__,
         log_level=_env_choice(
             "PYTHON_REPL_MCP_LOG_LEVEL",
