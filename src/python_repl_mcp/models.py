@@ -17,6 +17,8 @@ ExecutionStatus = Literal[
 ResetStatus = Literal["ok", "busy", "worker_error"]
 ResultType = Literal["value", "none", "absent", "exception", "timeout", "busy", "invalid_request", "worker_error"]
 InterruptReason = Literal["timeout"]
+ErrorType = Literal["exception", "timeout", "busy", "invalid_request", "worker_error"]
+SessionEvent = Literal["created", "expired", "replaced"]
 
 
 class ToolError(BaseModel):
@@ -36,21 +38,37 @@ class SessionSummary(BaseModel):
     python_version: str
 
 
+class TruncationInfo(BaseModel):
+    stdout: int | None = None
+    stderr: int | None = None
+
+
 class ExecuteResponse(BaseModel):
-    ok: bool
-    status: ExecutionStatus
     stdout: str = ""
-    stdout_truncated: bool = False
-    stdout_length: int = 0
     stderr: str = ""
-    stderr_truncated: bool = False
-    stderr_length: int = 0
-    result_type: ResultType = "absent"
-    interrupt_reason: InterruptReason | None = None
-    state_preserved: bool | None = None
     session_id: str | None = None
-    session_status: SessionState | None = None
-    commentary: str | None = None
+    error_type: ErrorType | None = None
+    state_preserved: bool | None = None
+    session_event: SessionEvent | None = None
+    truncation: TruncationInfo | None = None
+
+    def to_structured_content(self) -> dict[str, Any]:
+        payload: dict[str, Any] = {
+            "stdout": self.stdout,
+            "stderr": self.stderr,
+            "session_id": self.session_id,
+        }
+        if self.error_type is not None:
+            payload["error_type"] = self.error_type
+        if self.state_preserved is not None:
+            payload["state_preserved"] = self.state_preserved
+        if self.session_event is not None:
+            payload["session_event"] = self.session_event
+        if self.truncation is not None:
+            truncation = self.truncation.model_dump(mode="json", exclude_none=True)
+            if truncation:
+                payload["truncation"] = truncation
+        return payload
 
 
 class ResetSessionResponse(BaseModel):

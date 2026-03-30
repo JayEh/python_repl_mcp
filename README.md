@@ -15,9 +15,9 @@ Stateful local Python REPL MCP server.
 - Normal timeout (`interruptible`): code that can be interrupted in-process keeps the REPL session alive under the same `session_id` and returns `state_preserved=true`. Variables and imports persist for subsequent calls.
 - Blocking call timeout (`uninterruptible`): operations such as `time.sleep()`, blocking file I/O, or blocking network waits cannot be interrupted in-process. In that fallback path the worker process is killed and replaced, `state_preserved=false`, a new `session_id` is assigned, and all in-memory state is lost.
 
-`python` returns `ok`, `status`, `stdout`, `stdout_truncated`, `stdout_length`, `stderr`, `stderr_truncated`, `stderr_length`, `result_type`, `interrupt_reason`, `state_preserved`, `session_id`, and optional `commentary`. `stdout` includes both regular printed output and REPL-style echo for bare top-level expressions. Every top-level bare expression echoes in execution order, not just the last one. Use `print(...)` when you want explicit formatting or selective output.
+`python` always returns `stdout`, `stderr`, and `session_id`. Failures are marked with the MCP tool result `isError=true` and include `error_type`. Timeouts may also include `state_preserved`, session changes include `session_event`, and truncation is only reported when a stream was shortened. `stdout` includes both regular printed output and REPL-style echo for bare top-level expressions. Every top-level bare expression echoes in execution order, not just the last one. Use `print(...)` when you want explicit formatting or selective output.
 
-By default, `stdout` is capped at 8000 chars, `stderr` at 4000, tracebacks at 4000, and echoed repr values at 2000. The truncation flags and length fields tell you when output was cut and how large it was before truncation.
+By default, `stdout` is capped at 8000 chars, `stderr` at 4000, tracebacks at 4000, and echoed repr values at 2000. When truncation happens, the response includes a `truncation` object with the original stream lengths for the shortened streams.
 
 ## Tool surface
 
@@ -128,14 +128,13 @@ When `PYTHON_REPL_MCP_DEBUG_PRINT_LOGS=true`, the server prints debug traces to 
 - `_` tracks the last non-`None` bare-expression result displayed by the REPL.
 - Timeout behavior has two paths.
 - Normal timeout (`interruptible`) stops execution in-process, preserves session state under the same `session_id`, and returns `state_preserved=true`.
-- Blocking call timeout (`uninterruptible`) covers operations such as `time.sleep()`, blocking file I/O, or blocking network waits. In that fallback path the worker is replaced, `interrupt_reason` is still `timeout`, `state_preserved=false`, a new `session_id` is returned, and in-memory state is lost.
-- Very large outputs are truncated before they are returned, and the response reports truncation flags plus original output lengths.
-- `result_type` reports whether the last top-level bare expression produced a value, produced `None`, or was absent; non-OK calls use `exception`, `timeout`, `busy`, `invalid_request`, or `worker_error`.
-- `interrupt_reason="timeout"` identifies timeout-driven interruption explicitly, and `state_preserved` tells you whether the REPL state survived that timeout.
-- Session execution is serialized per client session. If the same live session is already running code, a second `python` call returns `status="busy"`.
+- Blocking call timeout (`uninterruptible`) covers operations such as `time.sleep()`, blocking file I/O, or blocking network waits. In that fallback path the worker is replaced, `state_preserved=false`, a new `session_id` is returned, and in-memory state is lost.
+- Very large outputs are truncated before they are returned, and the response reports truncation only for the affected streams.
+- Failures set MCP `isError=true` and include `error_type`.
+- Session execution is serialized per client session. If the same live session is already running code, a second `python` call returns `isError=true` with `error_type="busy"`.
 - Concurrency across different client sessions is allowed.
 - `reset_session` replaces the current session with a fresh one and returns the new `session_id`.
-- `commentary` is only present when the returned `session_id` changed since that client's previous tool call.
+- `session_event` is only present when the returned `session_id` changed since that client's previous `python` call.
 
 ## Development / verification
 

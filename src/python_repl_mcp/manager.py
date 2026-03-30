@@ -11,6 +11,7 @@ from .models import (
     InternalExecuteResult,
     ResetSessionResponse,
     SessionLookupStatus,
+    TruncationInfo,
     ToolError,
     Tombstone,
 )
@@ -70,19 +71,16 @@ class SessionManager:
             rendered_stderr = self._render_public_text(timeout_error.message, self.config.stderr_max_chars)
             return self._finalize_execute_response(
                 owner_key=owner_key,
-                ok=False,
-                status="invalid_request",
                 stdout="",
                 stdout_truncated=False,
                 stdout_length=0,
                 stderr=rendered_stderr.text,
                 stderr_truncated=rendered_stderr.truncated,
                 stderr_length=rendered_stderr.length,
-                result_type="invalid_request",
-                interrupt_reason=None,
+                error_type="invalid_request",
                 state_preserved=None,
                 session_id=self._current_live_session_id(owner_key),
-                commentary_reason=None,
+                session_event_reason=None,
             )
 
         prepared, selection_error = self._prepare_session_for_execute(owner_key)
@@ -93,19 +91,16 @@ class SessionManager:
             )
             return self._finalize_execute_response(
                 owner_key=owner_key,
-                ok=False,
-                status="worker_error",
                 stdout="",
                 stdout_truncated=False,
                 stdout_length=0,
                 stderr=rendered_stderr.text,
                 stderr_truncated=rendered_stderr.truncated,
                 stderr_length=rendered_stderr.length,
-                result_type="worker_error",
-                interrupt_reason=None,
+                error_type="worker_error",
                 state_preserved=None,
                 session_id=self._current_live_session_id(owner_key),
-                commentary_reason=None,
+                session_event_reason=None,
             )
 
         emit_debug_event(
@@ -138,19 +133,16 @@ class SessionManager:
                 self._clear_dead_owner_session(owner_key, prepared.session.session_id)
                 return self._finalize_execute_response(
                     owner_key=owner_key,
-                    ok=False,
-                    status="worker_error",
                     stdout=internal.stdout,
                     stdout_truncated=internal.stdout_truncated,
                     stdout_length=internal.stdout_length,
                     stderr=replacement_stderr.text,
                     stderr_truncated=replacement_stderr.truncated,
                     stderr_length=replacement_stderr.length,
-                    result_type="worker_error",
-                    interrupt_reason=internal.interrupt_reason,
+                    error_type="worker_error",
                     state_preserved=internal.state_preserved,
                     session_id=None,
-                    commentary_reason=None,
+                    session_event_reason=None,
                 )
             final_session_id = replacement.session_id
             final_reason = "timeout"
@@ -167,38 +159,32 @@ class SessionManager:
                 self._clear_dead_owner_session(owner_key, prepared.session.session_id)
                 return self._finalize_execute_response(
                     owner_key=owner_key,
-                    ok=False,
-                    status="worker_error",
                     stdout=internal.stdout,
                     stdout_truncated=internal.stdout_truncated,
                     stdout_length=internal.stdout_length,
                     stderr=replacement_stderr.text,
                     stderr_truncated=replacement_stderr.truncated,
                     stderr_length=replacement_stderr.length,
-                    result_type="worker_error",
-                    interrupt_reason=internal.interrupt_reason,
+                    error_type="worker_error",
                     state_preserved=internal.state_preserved,
                     session_id=None,
-                    commentary_reason=None,
+                    session_event_reason=None,
                 )
             final_session_id = replacement.session_id
             final_reason = "worker_error"
 
         return self._finalize_execute_response(
             owner_key=owner_key,
-            ok=internal.ok,
-            status=internal.status,
             stdout=internal.stdout,
             stdout_truncated=internal.stdout_truncated,
             stdout_length=internal.stdout_length,
             stderr=public_stderr.text,
             stderr_truncated=public_stderr.truncated,
             stderr_length=public_stderr.length,
-            result_type=self._public_result_type(internal),
-            interrupt_reason=internal.interrupt_reason,
+            error_type=self._public_error_type(internal),
             state_preserved=internal.state_preserved,
             session_id=final_session_id,
-            commentary_reason=final_reason,
+            session_event_reason=final_reason,
         )
 
     def reset_session(self, *, owner_key: object) -> ResetSessionResponse:
@@ -267,42 +253,37 @@ class SessionManager:
         self,
         *,
         owner_key: object,
-        ok: bool,
-        status: str,
         stdout: str,
         stdout_truncated: bool,
         stdout_length: int,
         stderr: str,
         stderr_truncated: bool,
         stderr_length: int,
-        result_type: str,
-        interrupt_reason: str | None,
+        error_type: str | None,
         state_preserved: bool | None,
         session_id: str | None,
-        commentary_reason: str | None,
+        session_event_reason: str | None,
     ) -> ExecuteResponse:
-        commentary = self._commentary_for_response(
+        session_event = self._session_event_for_execute_response(
             owner_key=owner_key,
             session_id=session_id,
-            reason=commentary_reason,
+            reason=session_event_reason,
         )
         if session_id is not None:
             self._owner_last_returned_session_ids[owner_key] = session_id
         return ExecuteResponse(
-            ok=ok,
-            status=status,
             stdout=stdout,
-            stdout_truncated=stdout_truncated,
-            stdout_length=stdout_length,
             stderr=stderr,
-            stderr_truncated=stderr_truncated,
-            stderr_length=stderr_length,
-            result_type=result_type,
-            interrupt_reason=interrupt_reason,
-            state_preserved=state_preserved,
             session_id=session_id,
-            session_status=self._current_session_status(session_id),
-            commentary=commentary,
+            error_type=error_type,
+            state_preserved=state_preserved,
+            session_event=session_event,
+            truncation=self._build_truncation(
+                stdout_truncated=stdout_truncated,
+                stdout_length=stdout_length,
+                stderr_truncated=stderr_truncated,
+                stderr_length=stderr_length,
+            ),
         )
 
     def _finalize_reset_response(
@@ -326,6 +307,41 @@ class SessionManager:
             status=status,
             session_id=session_id,
             commentary=commentary,
+        )
+
+    def _session_event_for_execute_response(
+        self,
+        *,
+        owner_key: object,
+        session_id: str | None,
+        reason: str | None,
+    ) -> str | None:
+        if session_id is None or reason is None:
+            return None
+        previous_session_id = self._owner_last_returned_session_ids.get(owner_key)
+        if previous_session_id == session_id:
+            return None
+        if reason == "created":
+            return "created"
+        if reason == "expired":
+            return "expired"
+        if reason in {"dead", "closed", "timeout", "worker_error"}:
+            return "replaced"
+        return None
+
+    def _build_truncation(
+        self,
+        *,
+        stdout_truncated: bool,
+        stdout_length: int,
+        stderr_truncated: bool,
+        stderr_length: int,
+    ) -> TruncationInfo | None:
+        if not stdout_truncated and not stderr_truncated:
+            return None
+        return TruncationInfo(
+            stdout=stdout_length if stdout_truncated else None,
+            stderr=stderr_length if stderr_truncated else None,
         )
 
     def _commentary_for_response(self, *, owner_key: object, session_id: str | None, reason: str | None) -> str | None:
@@ -426,9 +442,9 @@ class SessionManager:
             length=len(text) if raw_length is None else raw_length,
         )
 
-    def _public_result_type(self, internal: InternalExecuteResult) -> str:
+    def _public_error_type(self, internal: InternalExecuteResult) -> str | None:
         if internal.status == "ok":
-            return internal.result_type
+            return None
         if internal.status == "exception":
             return "exception"
         if internal.status == "timeout":
@@ -438,15 +454,6 @@ class SessionManager:
         if internal.status == "invalid_request":
             return "invalid_request"
         return "worker_error"
-
-    def _current_session_status(self, session_id: str | None) -> str | None:
-        if session_id is None:
-            return None
-        with self._lock:
-            session = self._sessions.get(session_id)
-            if session is None:
-                return None
-            return session.status
 
     def _resolve_timeout(self, timeout_seconds: float | None) -> tuple[float | None, ToolError | None]:
         if timeout_seconds is None:

@@ -20,25 +20,24 @@ def test_execute_creates_session_and_reuses_state(manager):
         code="x = 10\nprint(x + 5)",
         timeout_seconds=1.0,
     )
-    assert first.ok is True
-    assert first.status == "ok"
     assert first.stdout == "15\n"
     assert first.stderr == ""
     assert first.session_id is not None
+    assert first.error_type is None
+    assert first.session_event == "created"
+    assert first.truncation is None
     assert SESSION_ID_PATTERN.fullmatch(first.session_id)
-    assert first.commentary == f"Started session {first.session_id}."
 
     second = manager.execute(
         owner_key=owner,
         code="print(x + 7)",
         timeout_seconds=1.0,
     )
-    assert second.ok is True
-    assert second.status == "ok"
     assert second.stdout == "17\n"
     assert second.stderr == ""
     assert second.session_id == first.session_id
-    assert second.commentary is None
+    assert second.error_type is None
+    assert second.session_event is None
 
 
 def test_expired_session_creates_replacement_with_commentary(manager):
@@ -58,12 +57,11 @@ def test_expired_session_creates_replacement_with_commentary(manager):
         code="print('fresh session')",
         timeout_seconds=1.0,
     )
-    assert result.ok is True
-    assert result.status == "ok"
     assert result.session_id is not None
     assert result.session_id != old_session_id
     assert result.stdout == "fresh session\n"
-    assert result.commentary == f"Session expired; now {result.session_id}."
+    assert result.error_type is None
+    assert result.session_event == "expired"
 
 
 def test_timeout_preserves_state_for_interruptible_python(manager):
@@ -81,25 +79,23 @@ def test_timeout_preserves_state_for_interruptible_python(manager):
         code="while True:\n    value += 1",
         timeout_seconds=0.2,
     )
-    assert timed_out.ok is False
-    assert timed_out.status == "timeout"
     assert timed_out.session_id is not None
     assert timed_out.session_id == old_session_id
-    assert timed_out.interrupt_reason == "timeout"
+    assert timed_out.error_type == "timeout"
     assert timed_out.state_preserved is True
     assert timed_out.stderr
     assert "Session state was preserved" in timed_out.stderr
-    assert timed_out.commentary is None
+    assert timed_out.session_event is None
 
     preserved = manager.execute(
         owner_key=owner,
         code="print(value > 1)",
         timeout_seconds=1.0,
     )
-    assert preserved.ok is True
     assert preserved.session_id == timed_out.session_id
     assert preserved.stdout == "True\n"
-    assert preserved.commentary is None
+    assert preserved.error_type is None
+    assert preserved.session_event is None
 
 
 def test_reset_session_creates_new_id_and_clears_state(manager):
@@ -124,11 +120,10 @@ def test_reset_session_creates_new_id_and_clears_state(manager):
         code="print('x' in globals())",
         timeout_seconds=1.0,
     )
-    assert missing_name.ok is True
-    assert missing_name.status == "ok"
     assert missing_name.session_id == reset.session_id
     assert missing_name.stdout == "False\n"
-    assert missing_name.commentary is None
+    assert missing_name.error_type is None
+    assert missing_name.session_event is None
 
 
 def test_reset_session_without_prior_session_creates_one(manager):
@@ -182,18 +177,17 @@ def test_reset_session_while_busy_returns_busy(manager):
 
     thread.join(timeout=2.0)
     assert done
-    assert done[0].ok is True
+    assert done[0].error_type is None
 
 
 def test_exception_traceback_is_folded_into_stderr(manager):
     owner = object()
     result = manager.execute(owner_key=owner, code="1 / 0", timeout_seconds=1.0)
-    assert result.ok is False
-    assert result.status == "exception"
     assert result.session_id is not None
+    assert result.error_type == "exception"
+    assert result.session_event == "created"
     assert "ZeroDivisionError" in result.stderr
     assert "Traceback" in result.stderr
-    assert result.commentary == f"Started session {result.session_id}."
 
 
 def test_top_level_await_works(manager):
@@ -203,9 +197,8 @@ def test_top_level_await_works(manager):
         code="import asyncio\nresult = await asyncio.sleep(0, result=25)\nprint(result)",
         timeout_seconds=1.0,
     )
-    assert result.ok is True
-    assert result.status == "ok"
     assert result.stdout == "25\n"
+    assert result.error_type is None
 
 
 def test_input_is_blocked(manager):
@@ -215,8 +208,7 @@ def test_input_is_blocked(manager):
         code="input('prompt: ')",
         timeout_seconds=1.0,
     )
-    assert result.ok is False
-    assert result.status == "exception"
+    assert result.error_type == "exception"
     assert "disabled" in result.stderr
 
 
@@ -224,11 +216,12 @@ def test_stdout_is_captured_and_truncated(manager, test_config):
     owner = object()
     payload = "print('x' * 6000)"
     result = manager.execute(owner_key=owner, code=payload, timeout_seconds=1.0)
-    assert result.ok is True
-    assert result.status == "ok"
     assert result.stdout
     assert len(result.stdout) <= test_config.stdout_max_chars
     assert result.stdout.startswith("x")
+    assert result.truncation is not None
+    assert result.truncation.stdout == 6001
+    assert result.truncation.stderr is None
 
 
 def test_busy_session_returns_busy(manager):
@@ -269,15 +262,14 @@ def test_busy_session_returns_busy(manager):
         code="print(value + 1)",
         timeout_seconds=1.0,
     )
-    assert busy.ok is False
-    assert busy.status == "busy"
     assert busy.session_id == session_id
+    assert busy.error_type == "busy"
     assert "already executing code" in busy.stderr
-    assert busy.commentary is None
+    assert busy.session_event is None
 
     thread.join(timeout=2.0)
     assert done
-    assert done[0].ok is True
+    assert done[0].error_type is None
 
 
 def test_invalid_timeout_returns_invalid_request(manager):
@@ -287,9 +279,8 @@ def test_invalid_timeout_returns_invalid_request(manager):
         code="print('hello')",
         timeout_seconds=0,
     )
-    assert result.ok is False
-    assert result.status == "invalid_request"
     assert result.session_id is None
+    assert result.error_type == "invalid_request"
     assert "greater than 0" in result.stderr
 
 
@@ -316,9 +307,12 @@ def test_distinct_owners_are_isolated(manager):
     assert first.session_id is not None
     assert second.session_id is not None
     assert first.session_id != second.session_id
+    assert first.session_event == "created"
+    assert second.session_event == "created"
     assert second.stdout == "False\n"
     assert third.session_id == first.session_id
     assert third.stdout == "7\n"
+    assert third.session_event is None
 
 
 def test_session_id_collision_retries_until_unique(manager, monkeypatch):
@@ -341,8 +335,8 @@ def test_session_id_collision_retries_until_unique(manager, monkeypatch):
         code="print('owner b')",
         timeout_seconds=1.0,
     )
-    assert second.ok is True
     assert second.session_id == replacement_id
+    assert second.error_type is None
 
 
 def test_capacity_exhausted_is_explicit(test_config):
@@ -350,12 +344,11 @@ def test_capacity_exhausted_is_explicit(test_config):
     manager = SessionManager(small)
     try:
         first = manager.execute(owner_key=object(), code="print(1)", timeout_seconds=1.0)
-        assert first.ok is True
+        assert first.error_type is None
 
         second = manager.execute(owner_key=object(), code="print(2)", timeout_seconds=1.0)
-        assert second.ok is False
-        assert second.status == "worker_error"
         assert second.session_id is None
+        assert second.error_type == "worker_error"
     finally:
         manager.shutdown()
 
@@ -373,7 +366,7 @@ def test_debug_print_logs_show_code_and_output(test_config, capsys):
             code="print('hello from repl')\n6 * 7",
             timeout_seconds=1.0,
         )
-        assert result.ok is True
+        assert result.error_type is None
     finally:
         manager.shutdown()
 

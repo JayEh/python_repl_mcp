@@ -97,43 +97,24 @@ async def test_stdio_server_python_and_reset_session():
             assert "timeout_seconds" not in python_tool.inputSchema.get("properties", {})
 
             first = await session.call_tool("python", {"code": "x = 4\nprint(x + 1)"})
+            assert first.isError is False
             first_data = first.structuredContent
             assert first_data == {
-                "ok": True,
-                "status": "ok",
                 "stdout": "5\n",
-                "stdout_truncated": False,
-                "stdout_length": 2,
                 "stderr": "",
-                "stderr_truncated": False,
-                "stderr_length": 0,
-                "result_type": "none",
-                "interrupt_reason": None,
-                "state_preserved": None,
                 "session_id": first_data["session_id"],
-                "session_status": "ready",
-                "commentary": f"Started session {first_data['session_id']}.",
+                "session_event": "created",
             }
             first_session_id = first_data["session_id"]
             assert SESSION_ID_PATTERN.fullmatch(first_session_id)
 
             second = await session.call_tool("python", {"code": "print(x + 10)"})
+            assert second.isError is False
             second_data = second.structuredContent
             assert second_data == {
-                "ok": True,
-                "status": "ok",
                 "stdout": "14\n",
-                "stdout_truncated": False,
-                "stdout_length": 3,
                 "stderr": "",
-                "stderr_truncated": False,
-                "stderr_length": 0,
-                "result_type": "none",
-                "interrupt_reason": None,
-                "state_preserved": None,
                 "session_id": first_session_id,
-                "session_status": "ready",
-                "commentary": None,
             }
 
             reset = await session.call_tool("reset_session", {})
@@ -145,22 +126,12 @@ async def test_stdio_server_python_and_reset_session():
             assert reset_data["commentary"] == f"Reset session; now {reset_data['session_id']}."
 
             third = await session.call_tool("python", {"code": "print('x' in globals())"})
+            assert third.isError is False
             third_data = third.structuredContent
             assert third_data == {
-                "ok": True,
-                "status": "ok",
                 "stdout": "False\n",
-                "stdout_truncated": False,
-                "stdout_length": 6,
                 "stderr": "",
-                "stderr_truncated": False,
-                "stderr_length": 0,
-                "result_type": "none",
-                "interrupt_reason": None,
-                "state_preserved": None,
                 "session_id": reset_data["session_id"],
-                "session_status": "ready",
-                "commentary": None,
             }
 
 
@@ -185,32 +156,22 @@ async def test_stdio_server_timeout_replaces_non_interruptible_session():
                 "python",
                 {"code": "value = 1\nimport time\ntime.sleep(5.5)"},
             )
+            assert timed_out.isError is True
             timed_out_data = timed_out.structuredContent
-            assert timed_out_data["ok"] is False
-            assert timed_out_data["status"] == "timeout"
+            assert timed_out_data["stdout"] == ""
             assert timed_out_data["session_id"] != first_session_id
-            assert timed_out_data["interrupt_reason"] == "timeout"
+            assert timed_out_data["error_type"] == "timeout"
             assert timed_out_data["state_preserved"] is False
+            assert timed_out_data["session_event"] == "replaced"
             assert "could not be interrupted safely" in timed_out_data["stderr"]
-            assert timed_out_data["commentary"] == f"Session timed out; now {timed_out_data['session_id']}."
 
             replacement = await session.call_tool("python", {"code": "print('value' in globals())"})
+            assert replacement.isError is False
             replacement_data = replacement.structuredContent
             assert replacement_data == {
-                "ok": True,
-                "status": "ok",
                 "stdout": "False\n",
-                "stdout_truncated": False,
-                "stdout_length": 6,
                 "stderr": "",
-                "stderr_truncated": False,
-                "stderr_length": 0,
-                "result_type": "none",
-                "interrupt_reason": None,
-                "state_preserved": None,
                 "session_id": timed_out_data["session_id"],
-                "session_status": "ready",
-                "commentary": None,
             }
 
 
