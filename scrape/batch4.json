@@ -1,0 +1,670 @@
+{
+  "Topicals": {
+    "slug": "topicals-",
+    "products": [
+      {
+        "name": "Body Budder Coconut, Grapefruit & Mint High CBD 56ml Relief Cream",
+        "description": "Relieving infused topical body butter featuring exclusively high CBD cannabinoid content. Formulated with over 70% certified organic ingredients. Paraben and phthalate free. Unwind and restore with Body Budder while enjoying its delightful aromas. Start small, massage into skin, and enjoy quick and effective relief. Avoid broken skin, eyes, and mucus membranes. For topical use only.",
+        "price": "$48.76 CAD",
+        "sku": "CNB-18008034",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "52 grams",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1698871286/ctilforcc9ufhizzpdrx.jpg"
+        ],
+        "category": "Topicals"
+      },
+      {
+        "name": "Wildflower CBD Extra Strength 1 x 60g Relief \"Jointment\" Stick",
+        "description": "CBD Extra Strength Relief Stick is our strongest topical to date. It features high concentration of CBD, blended with coconut oil, Shea Butter, and essential oils such as arnica and wintergreen. The texture and stick applicator allow for easy and targeted application, while peppermint and eucalyptus result in our Relief Stick's signature lasting scent.",
+        "price": "$43.83 CAD",
+        "sku": "CNB-05507642",
+        "flower_type": "CBD",
+        "in_stock": true,
+        "size": "60 grams",
+        "thc_amount": "0.1% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1693241870/bvimd1lafvpa3n3avsbc.jpg"
+        ],
+        "category": "Topicals"
+      },
+      {
+        "name": "Warming Deep Tissue Stick 30g Balm",
+        "description": "Roll on targeted muscle relief with the Warming Deep Tissue Stick, a 300mg THC and 300mg CBD topical with a convenient roll-on applicator for targeted warmth, deep tissue recovery and soothing satisfaction. The smooth and supple textured topical starts warm and tingly, slowly making way to soothing, cool relief. Wherever you need extra attention, the Warming Deep Tissue Stick delivers a potent remedy of cannabinoids and plant extracts of camphor and menthol. Enhance your recovery with the cool, comforting relief of the Solei Warming Deep Tissue Stick.",
+        "price": "$33.75 CAD",
+        "sku": "CNB-00309647",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "30 grams",
+        "thc_amount": "300.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1728495450/yov1yvnw5dkjibdvowgx.jpg"
+        ],
+        "category": "Topicals"
+      },
+      {
+        "name": "Jointment Massage Butter THC/CBD 5:1 Full Spectrum 28g Body Butter",
+        "description": "Jointment is a full-spectrum, high-THC product with carefully selected terpenes, whipped into 100% natural oils such as jojoba, and natural butters including shea & mango. \r<br>\r<br>Researched and tested to provide an entourage effect for maximum effects, with a luxurious feel, unlike anything on the market. Our Beta-Caryophyllene terpene blend offers a unique experience, akin to cannabinoids when interacting with CB2 receptors. \r<br>\r<br>It also acts as an ethosome for absorption efficiencies!",
+        "price": "$29.15 CAD",
+        "sku": "CNB-13210881",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "28 grams",
+        "thc_amount": "250.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1734382991/w6gfprmtvevzbrcccplg.jpg"
+        ],
+        "category": "Topicals"
+      }
+    ],
+    "total_in_catalog": 4
+  },
+  "Beverages": {
+    "slug": "beverages",
+    "products": [
+      {
+        "name": "Sweet Justice Elderflower Pom Sparkling Beverage 355mL",
+        "description": "Elderflower Pom is a vibrant, uplifting sipper that presents a perfect balance of soft elderflower aromas with a splash of tart, zesty pomegranate. Made with natural botanical essences and fruit flavours. Nano-infused for fast onset, balanced 1:1 ratio with 5mg THC and 5mg CBD. Imagine running through blooming fields of elderflowers while getting sun-showered by pomegranate arils raining down into your mouth as the spritzy flavours dance on your tastebuds.",
+        "price": "$7.12 CAD",
+        "sku": "CNB-15306546",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "355 grams",
+        "thc_amount": "5.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1657039955/vyekahqf7chjhkoe6fon.jpg"
+        ],
+        "category": "Beverages"
+      },
+      {
+        "name": "Wild Raspberry Lemonade 355mL Beverage",
+        "description": "Quench different with a RIFF ccannabis beverage. A bubbly sweet-tart explosion of raspberry and lemon that begs you back for another sip. Real fruit, natural flavour, no artificial colours and no cannabis aftertaste. At 10mg THC per 355ml can, this nano-emulsified cannabis beverage is crafted to the highest standards with high-quality ingredients.",
+        "price": "$6.25 CAD",
+        "sku": "CNB-00307578",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "355 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1680787780/bzlfhvqwagtwnuvwcqld.jpg"
+        ],
+        "category": "Beverages"
+      },
+      {
+        "name": "Mollo 10 (THC/CBG) 355 ml",
+        "description": "Double-brewed for a well-balanced taste with 10mg THC + 10mg CBG.  Best served in a chilled glass.",
+        "price": "$5.37 CAD",
+        "sku": "CNB-15506992",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "355 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1677258869/t8izbwutrwlqluaj72cd.jpg"
+        ],
+        "category": "Beverages"
+      },
+      {
+        "name": "XMG Plus GRAPE APE SODA (THC/CBG) 355ml",
+        "description": "Bold Grape Soda with 10mg THC + 10mg CBG + Guarana extract for a fast onset of 15-20min.  Serve straight up, right out of the can.",
+        "price": "$7.15 CAD",
+        "sku": "CNB-15506991",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "355 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1680787839/v8trdovrv44b6ae8duig.jpg"
+        ],
+        "category": "Beverages"
+      },
+      {
+        "name": "Mollo - Crisp Apple Cider THC:CBG 355mL Sparkling Beverage",
+        "description": "Crisp & refreshing apple cider with 10mg THC + 10mg CBG. Best served in a chilled glass over ice.",
+        "price": "$6.27 CAD",
+        "sku": "CNB-15507618",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "355 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1684354880/mtdgnm73ddhexykbas6b.jpg"
+        ],
+        "category": "Beverages"
+      },
+      {
+        "name": "XMG+ Tropical Cream Float (THC/CBG) 355 ml",
+        "description": "Your X to the power of plus.  A blast of mango, pineapple, vanilla and caramel with 10mg THC + 10mg CBG + Guarana extract for a fast onset of approximately 15-20min.  Serve straight up, right out of the can.",
+        "price": "$7.15 CAD",
+        "sku": "CNB-15508097",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "355 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1698872608/qpc6p6ff3lhqsobuzhzh.jpg"
+        ],
+        "category": "Beverages"
+      },
+      {
+        "name": "Bubble Kush Orange THC 355ML Soda",
+        "description": "Our fizzyologist has really crushed it this time. Delicious orange soda with 10mg THC. Drink it ice cold. Feel the fizz. Please drink responsibly and always recycle.",
+        "price": "$6.29 CAD",
+        "sku": "CNB-06007204",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "355 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1664456434/z8o9f7g2zfrzgwqu0ogd.jpg"
+        ],
+        "category": "Beverages"
+      },
+      {
+        "name": "XMG+ Paradise Treat (THC/CBG) 355ml",
+        "description": "Your X to the power of plus. Bold, fruity flavours with 10mg THC + 10mg CBG + Guarana extract for a fast onset of approximately 15-20min.  Serve straight up, right out of the can.",
+        "price": "$7.15 CAD",
+        "sku": "CNB-15508099",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "355 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1695154790/srvftgqkhzxy6ucpcuuq.jpg"
+        ],
+        "category": "Beverages"
+      },
+      {
+        "name": "Blueberry Pomegranate 355mL Rapid Seltzer",
+        "description": "Versus Rapid Seltzers are made with SoRSE cannabis emulsion technology which delivers a predictable and consistent onset with almost no cannabis taste or smell. Containing 10 mg of THC, each can of this refreshing carbonated beverage tastes clean and crisp.",
+        "price": "$5.69 CAD",
+        "sku": "CNB-05108107",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "355 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1689791625/velp0omb32t0veovm488.jpg"
+        ],
+        "category": "Beverages"
+      },
+      {
+        "name": "XMG+ Lemon Iced Tea (THC/CBG) 355ml",
+        "description": "Your X to the power of plus.  A blast of Lemon Iced Tea with 10mg THC + 10mg CBG + Guarana extract for a fast onset of approximately 15-20min.  Serve straight up, right out of the can.",
+        "price": "$7.15 CAD",
+        "sku": "CNB-15508096",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "355 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1695154813/fiwpzrukk5h155py6mjg.jpg"
+        ],
+        "category": "Beverages"
+      },
+      {
+        "name": "Recharge 355mL Sparkling Beverage",
+        "description": "This beverage is bursting with flavour from all-natural orange, pineapple & passionfruit juices mixed with sparkling water and no cannabis aftertaste.",
+        "price": "$8.99 CAD",
+        "sku": "CNB-15309354",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "355 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1709223711/oz8t3cz7yg0kjmxcxdyx.jpg"
+        ],
+        "category": "Beverages"
+      },
+      {
+        "name": "Cream Soda Zero 355ml Soda",
+        "description": "Flavour-forward, all-natural flavours and colours, made without sugar and lightly carbonated. Each sleek can of this cream soda beverage has 10 mg of nano-infused THC.",
+        "price": "$6.70 CAD",
+        "sku": "CNB-02009855",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "355 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1724379804/usmngdayaii31i0al3es.jpg"
+        ],
+        "category": "Beverages"
+      },
+      {
+        "name": "Orange Soda Zero 355ml Soda",
+        "description": "Flavour-forward, all-natural flavours and colours, made without sugar and lightly carbonated. Each sleek can of this orange soda beverage has 10 mg of nano-infused THC.",
+        "price": "$6.69 CAD",
+        "sku": "CNB-02009856",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "355 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1724379491/uiya5q4tpvlveihvkdz6.jpg"
+        ],
+        "category": "Beverages"
+      },
+      {
+        "name": "Mango Passionfruit 355mL Sparkling Beverage",
+        "description": "Satisfy your thirst with the naturally delicious tropical flavours of Mango Passionfruit, a sparkling beverage made with real fruit juice infused with 25mg of CBD. They're a refreshing tropical treat with bright flavours that are the perfect pick-me-up for a productive day. With no lingering cannabis flavour, these 355ml cans are discreet, delicious and feature just the right amount of sweetness while being a convenient way to experience a non-intoxicating dose of CBD. Cheers!",
+        "price": "$5.35 CAD",
+        "sku": "CNB-00308057",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "355 grams",
+        "thc_amount": "0.1% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1691500807/tywrui1ddoizx7vlwrgz.jpg"
+        ],
+        "category": "Beverages"
+      },
+      {
+        "name": "XMG Zero Cherry Cola Zero 355ml Soda",
+        "description": "Zero sugar, zero calories, zero compromise. XMG Zero - Cherry Cola Zero comes correct with all-natural flavours and a rollercoaster of classic cherry cola vibes. This is peak refreshment in a bubbly beverage that'll leave your tastebuds tingling. With nano-emulsified THC, we've elevated the fizzy, nostalgic magic of cherry cola in 355ml cans, so you can relax and unwind quickly.",
+        "price": "$6.26 CAD",
+        "sku": "CNB-02010396",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "355 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1727393666/eo8ic8savfy4cmaurzml.jpg"
+        ],
+        "category": "Beverages"
+      },
+      {
+        "name": "Mollo Seltzers Blackberry Seltzer 355ml Sparkling Beverage",
+        "description": "Sip back and unwind with Mollo Setlzers - Blackberry Seltzer, a light and refreshing way to chill. Enjoy the familiar effervescence and all-natural, bold blackberry flavours infused with nano-emulsified 10mg THC and 20mg CBD, allowing you to quickly unwind and connect. And with zero sugar and zero calories, it's the perfect guilt-free indulgence. And nothing in here is artificial either. Chill then serve, or serve on ice? We'll leave that up to you.",
+        "price": "$6.26 CAD",
+        "sku": "CNB-02010394",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "355 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1728496052/uvlg7b6blrkur86nuenw.jpg"
+        ],
+        "category": "Beverages"
+      },
+      {
+        "name": "OG Cola 5THC & 5CBG 355ML Soda",
+        "description": "OG Cola is a throwback to the clean, classic taste of what a traditional cola should be. Keepin' it real with real sugar and natural flavours.  NOW UPDATED WITH 5MG THC & 5MG CBG",
+        "price": "$7.12 CAD",
+        "sku": "CNB-15309883",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "355 grams",
+        "thc_amount": "5.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1732904231/ooufxj0zoob4zk5igzqe.png"
+        ],
+        "category": "Beverages"
+      },
+      {
+        "name": "Astrolab Interstellar Rocket Lime Live Rosin Soda 10mg THC 355ml Soda",
+        "description": "Blast off with Astrolab's Interstellar Rocket Lime Live Rosin Soda, your all-natural ticket to a vibrant, citrus, solventless infusion. Each bottle is a burst of fresh, zesty lime flavor, perfectly balanced with the clean, crisp essence of our solventless live rosin. Harnessing the power of sun-grown, glacial-fed cannabis, extracted solely through heat and pressure, we capture the plant's full spectrum of terpenes and cannabinoids. Savor the lively lime kick that rockets your palate into a new dimension of refreshment and relaxation.",
+        "price": "$8.68 CAD",
+        "sku": "CNB-16710531",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "355 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1734023465/x9xlj87cnawu556tlfic.jpg"
+        ],
+        "category": "Beverages"
+      },
+      {
+        "name": "XMG+ Blackberry Lemonade CBG 355ml Beverage",
+        "description": "Very berry refreshment mingles with a bold tartness in XMG+ Blackberry Lemonade. You'll be sipping on sunshine with the real lemon and blackberry fruit juices infused with nano-emulsified 10mg THC, 10mg CBG and less than 30mg caffeine from guarana extract for a super-quick caffeine kick. All natural, non-carbonated and exceptionally smooth, this is the perfect way to find an elevated vibe. The potent THC and CBG cannabinoids are ready to enjoy in 355ml cans for smooth, stimulating refreshment you can enjoy right out of the can, or on ice.",
+        "price": "$7.15 CAD",
+        "sku": "CNB-02010397",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "355 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1735063509/fx4fgqksogy9eoqcivsx.jpg"
+        ],
+        "category": "Beverages"
+      },
+      {
+        "name": "Astrolab Interstellar Live Rosin Cream Soda 10mg THC 355ml Soda",
+        "description": "Dive into the cosmos with Astrolab's Interstellar Live Rosin Cream Soda, where every sip offers a journey through the galaxy of flavor and purity. Crafted using only the finest sun-grown, glacial-fed cannabis, our soda is infused with 100% solventless live rosin. Extracted purely through heat and pressure, our method preserves the rich terpenes and minor cannabinoids, delivering a drink that's not just refreshingly smooth, but also vibrantly potent. This cream soda is a tribute to natural processes and cosmic curiosity-perfect for those who seek solventless exploration in every effervescent bubble.",
+        "price": "$8.68 CAD",
+        "sku": "CNB-16710530",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "355 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1735064072/i23uiegjwr2xoags4pct.jpg"
+        ],
+        "category": "Beverages"
+      }
+    ],
+    "total_in_catalog": 31
+  },
+  "Seeds": {
+    "slug": "seeds",
+    "products": [
+      {
+        "name": "Timewarp Auto Flower 5 Pack of Seeds",
+        "description": "Cultivated for Canadian climates, Timewarp Autoflower is a very pungent strain with a pinene-dominant palette making your harvested flower fresh and fragrant. Best of all, this autoflower finishes early, which means you'll always get your harvest done on time.",
+        "price": "$61.86 CAD",
+        "sku": "CNB-11804563",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "5 grams",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1695309267/qaid3yaupbe8gv1c5osk.jpg"
+        ],
+        "category": "Seeds"
+      },
+      {
+        "name": "Golden Melons (Feminized) 5 pack of seeds",
+        "description": "A harmonious blend of two legendary varieties, the Cali classic, GSC and the new Watermelon Sugar come together for a vigorously potent grow. The blend of old school genetics and modern marvels make this an ideal strain for both indoor and outdoor cultivation.",
+        "price": "$41.91 CAD",
+        "sku": "CNB-08709318",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1750795177/itkjpask6iugcsuac99o.jpg"
+        ],
+        "category": "Seeds"
+      }
+    ],
+    "total_in_catalog": 2
+  },
+  "Accessories": {
+    "slug": "accessories",
+    "products": [
+      {
+        "name": "Gun Metal",
+        "description": "",
+        "price": "$25.20 CAD",
+        "sku": "EZGRIND1GM2-0",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1682713216/k94drjlsdn456rruubn9.webp"
+        ],
+        "category": "Accessories"
+      },
+      {
+        "name": "King",
+        "description": "",
+        "price": "$19.17 CAD",
+        "sku": "RAL-RAW-002-KSS",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686241707/kbftid96ra1xnvwmchgf.jpg"
+        ],
+        "category": "Accessories"
+      },
+      {
+        "name": "Smokin' Clean Tapered Soft Pipe Cleaners",
+        "description": "24 Cleaners per bundle<br>Extra Absorbent 100% Cotton Filler",
+        "price": "$3.32 CAD",
+        "sku": "244-4596",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686234914/vvbqtmhjzxwtrnlr04tk.jpg"
+        ],
+        "category": "Accessories"
+      },
+      {
+        "name": "Small (150 - 600 ml)",
+        "description": "",
+        "price": "$144.48 CAD",
+        "sku": "628242500821",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686071105/zqyyai6hdl86gofenw2e.png"
+        ],
+        "category": "Accessories"
+      },
+      {
+        "name": "Zig Zag Single Wide Blue Rolling Papers",
+        "description": "A free-burning take on the original iconic Zig-Zag White Kutcorners. Easy to roll, with a faster burn.<br>70mm x 38mm<br>Made using Natural Flax Plant Fibers<br>100% Natural Gum Arabic<br>25 booklets per carton, 100 papers per booklet",
+        "price": "$2.81 CAD",
+        "sku": "ZZ101002",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686073435/v2boajmxumpmhrj3jne8.jpg"
+        ],
+        "category": "Accessories"
+      },
+      {
+        "name": "Raw Perfect Cone Filler - King Size",
+        "description": "Works with raw cones king size<br>Faster and work easily<br>Contains: Natural Bamboo Poker, Temper and Replacement Tip",
+        "price": "$9.25 CAD",
+        "sku": "RAWCONFILKS-4402)",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686234562/oal1evwim7sybhkllyeg.jpg"
+        ],
+        "category": "Accessories"
+      },
+      {
+        "name": "Lean",
+        "description": "",
+        "price": "$15.81 CAD",
+        "sku": "RAWSI-LE0483",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686241668/vvhaxi5z9b1vjfesba7p.jpg"
+        ],
+        "category": "Accessories"
+      },
+      {
+        "name": "Black",
+        "description": "",
+        "price": "$37.80 CAD",
+        "sku": "INV-BWL-005-BLK",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686257330/i70zuvoamgfgdkpjhho1.jpg"
+        ],
+        "category": "Accessories"
+      },
+      {
+        "name": "Pulsar Quartz Banger & Ball Carb Cap Set 90 degree",
+        "description": "Pulsar quartz banger & ball carb cap sets include a ball style carb cap and a 14mm flat top quartz banger. Enhance every dab session with a carb cap to harness directional airflow to fully vaporize concentrates. Sold in assorted carb cap colours that may vary from images. The banger chamber is 34mm tall with a 21mm wide inner chamber, and the carb cap has a 25mm diameter.<br><br>Pulsar Banger Features:<br>Size: 14mm Male<br>90 Degree<br>Flat Top Style Banger<br>Ball Style Carb Cap<br>Made with 100% Quartz<br>Assorted Colours<br>What's in the Box:<br>1x - 90\u00b0 Quartz Pulsar Banger<br>1x - Assorted Pulsar Ball Carb Cap",
+        "price": "$33.44 CAD",
+        "sku": "PU SA3068-90",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686257767/rueozpgldfjdvqxmnxgn.jpg"
+        ],
+        "category": "Accessories"
+      },
+      {
+        "name": "Ongrok Acacia Wood Tray",
+        "description": "Perfect rolling solution that looks good anywhere \u2013 home, office, cottage or on-the-go. <br><br>Handmade and unique; no two trays are the exact same <br>Food safe <br>Large rolling surface<br>Discard corner",
+        "price": "$42.00 CAD",
+        "sku": "628242500760",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686081948/aux14cugtiniccisknhj.png"
+        ],
+        "category": "Accessories"
+      },
+      {
+        "name": "Zig Zag Single Wide White Kutcorners Rolling Papers",
+        "description": "Zig-Zag White Kutcorners is the original and iconic sku that has established Zig Zags' quality reputation as the leader in the industry. A thin-weight paper that\u2019s easy to roll and burns slowly.<br>Derived from the sap of the African acacia tree, the natural properties of gum Arabic provide a consistent seal without impacting the taste.<br><br>-70mm x 38mm<br>-Made using Natural Flax Plant Fibers<br>-100% Natural Gum Arabic<br>-25 booklets per carton<br>-100 papers per booklet",
+        "price": "$2.81 CAD",
+        "sku": "ZZ101001",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686073165/b0s6yleva2w7k81yagdv.jpg"
+        ],
+        "category": "Accessories"
+      },
+      {
+        "name": "Black",
+        "description": "",
+        "price": "$40.31 CAD",
+        "sku": "628242500975",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686084733/r04swxrcl0pimslmcutq.png"
+        ],
+        "category": "Accessories"
+      },
+      {
+        "name": "Gunmetal",
+        "description": "",
+        "price": "$37.80 CAD",
+        "sku": "5PCGRIND1GM",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686000998/jw8yii0xvytx0sxbar7m.jpg"
+        ],
+        "category": "Accessories"
+      },
+      {
+        "name": "HMP 4.5\" downstem",
+        "description": "HMP Stems are great replacement downstems for your waterpipe or bong. Available in a variety of sizes, these stems are made from sturdy glass making them tough to break.",
+        "price": "$6.70 CAD",
+        "sku": "H1001198",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686066129/hfnl6spf9lc5kvxxutoj.jpg"
+        ],
+        "category": "Accessories"
+      },
+      {
+        "name": "Decarboxylation Kit",
+        "description": "EASY TO DECARB | Our 4oz Decarb Container is made of food-grade 304 stainless-steel for even & accurate heating of herbs.  Simply add your desired amount to the container & put the lid on \u2013 close the air lock but do not close the latches before placing the container in the oven.  Once decarbing is done, open the airlock and allow to cool.  Now your herbs are ready for whatever culinary adventures you have planned!<br><br>INFUSION ACCESSORIES | ONGROK\u2019s Decarb Kit comes complete with infusion accessories such as the 190 micron filter and a mini mold kit!  Once you\u2019ve infused your decarbed herb into an oil, butter or tincture base, you can use the filter to separate the herb from the liquids.  The mini mold trays are oven and freezer safe and are perfect for making gummies, candy, baked edibles and more!<br><br>SMELL-PROOF STORAGE | When you\u2019re done decarbing, use this container for air-tight, odorless storage!  This container keeps your items secure with 4 latches to keep the lid in place.  Improve the longevity of herb & food items by placing one of our 62% 2-way humidity packs inside the container for added freshness!<br><br>SIMPLE CLEAN UP | All accessories in this kit are dishwasher safe!  Once you\u2019re done decarbing, storing or baking, simply add your accessories to your dishwasher & let your machine take care of the mess! <br><br> RISK-FREE GUARANTEE | At ONGROK, our goal is to \"ENHANCE YOUR EXPERIENCE\", by bringing you the best products possible.  If you're ever dissatisfied, just reach out and we'll be certain to make things right!",
+        "price": "$54.60 CAD",
+        "sku": null,
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686073177/arm70z85nqphevfnvz4c.jpg"
+        ],
+        "category": "Accessories"
+      },
+      {
+        "name": "Brownies - USB Charger for 510 battery",
+        "description": "Auto Safety Shut Off<br>510 Thread<br>Rapid Charge<br>Preserves Battery Cells",
+        "price": "$2.34 CAD",
+        "sku": "BRO-2741",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686418922/wngvsjd0warfx9aykd99.jpg"
+        ],
+        "category": "Accessories"
+      },
+      {
+        "name": "Raw Hemp Wick - 1 meter strands",
+        "description": "250ft / 76m<br>There are 2 ingredients in RAW Hemp Wick:<br>1. Natural Unbleached Hemp<br>2. Beeswax ",
+        "price": "$0.50 CAD",
+        "sku": "RAW-250FT-6802",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686240483/okx0ki0ogsamdfbbjnps.jpg"
+        ],
+        "category": "Accessories"
+      },
+      {
+        "name": "Green",
+        "description": "",
+        "price": "$40.31 CAD",
+        "sku": "628242501774",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686084733/r04swxrcl0pimslmcutq.png"
+        ],
+        "category": "Accessories"
+      },
+      {
+        "name": "Ongrok - Childproof Jar 1000ml",
+        "description": "<br>ONGROK\u2019s storage jar is smell proof, made from high quality borosilicate glass, and complete with a child-resistant lid.  Our glass storage jar frosted for UV protection and comes with 3 colour-coded rubber o\u2019rings, so you can easily organize, and identify your strains.  A cost-effective upgrade from standard flower packaging!",
+        "price": "$31.92 CAD",
+        "sku": "628242501743",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686074037/vfdarioo5p8zimlmaozr.jpg"
+        ],
+        "category": "Accessories"
+      },
+      {
+        "name": "Randy's 0.625 inch Brass Screen",
+        "description": "Randy\u2019s Mesh Screens are a simple and effective filtration system created with the highest grade of materials available to ensure an elevated smoking experience for any user.<br><br>Each pouch contains 20 screens<br>Premium Grade Brass",
+        "price": "$2.52 CAD",
+        "sku": null,
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686233050/tw3wyis5ior6w4vlikwl.jpg"
+        ],
+        "category": "Accessories"
+      }
+    ],
+    "total_in_catalog": 113
+  }
+}

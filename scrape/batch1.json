@@ -1,0 +1,860 @@
+{
+  "Vapes": {
+    "slug": "vape",
+    "products": [
+      {
+        "name": "General Admission - Peach Ringz 0.95 g Prefilled Vape Cartridge",
+        "description": "Made for the masses, General Admission vapes are all about flavour.  Big. Bold. Bringing people together. General Admission uses the power of taste to encourage moments of discovery for everyone to partake. We create quality THC distillate infused with botanical terpenes that complement the natural aromas of our strain selection. Peach Ringz is a sticky sweet and all-around sour burst of that classic slice of peach. Floral notes round out the sugary profile of this favourite strain, known for being exceptionally smooth and potent.",
+        "price": "$33.19 CAD",
+        "sku": "CNB-06105057",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "0.95 grams",
+        "thc_amount": "93.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1657040033/cosr06xi9ovxcymtna6r.jpg"
+        ],
+        "category": "Vapes"
+      },
+      {
+        "name": "General Admission - Tiger Blood 0.95 g Prefilled Vape Cartridge",
+        "description": "Made for the masses, General Admission vapes are all about flavour. Big. Bold. Bringing people together. General Admission uses the power of taste to encourage moments of discovery for everyone to partake. We create quality THC distillate infused with botanical terpenes that complement the natural aromas of our strain selection. Tiger Blood is an exciting journey into the rare and mysterious. Hints of berry and blood orange present a rich red fruit profile, and a robust aroma that can only be described as exotic. This deep flavour is rounded out with a subtle undertone of coconut on the exhale for a unique finish. Compatible with 510 thread devices (not included)",
+        "price": "$33.19 CAD",
+        "sku": "CNB-06105740",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "0.95 grams",
+        "thc_amount": "94.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1664456501/ypeobqyjloebj6yy3p7h.jpg"
+        ],
+        "category": "Vapes"
+      },
+      {
+        "name": "Back Forty - Kush Mint Hybrid 1.0 g Prefilled Vape Cartridge",
+        "description": "Back Forty Kush Mint Hybrid strain has a refreshingly and sharp burst of mint with a gentle lemongrass finish. The main terpenes are menthol and limonene. This high-potency vape has no fillers. Perfect for your Back Forty Adventures. Compatible with 510 thread devices. Device not included.",
+        "price": "$33.19 CAD",
+        "sku": "CNB-04102087",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "92.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1623781062/exiissspbzaiizevmio0.jpg"
+        ],
+        "category": "Vapes"
+      },
+      {
+        "name": "BOXHOT Cruise Control Nitro 2.0 g Prefilled Cart",
+        "description": "Put the top down and let your mind drift with the biggest and the best. Revved up with a big blast of CBG, Nitro takes your morning buzz up to eleven with electric watermelon and tangy berry flavours that keep you coming back all day long. The BOXHOT Cruise Control Nitro 2.0 g vape cart gets you where you're going, whether you're full throttle or just wanna coast. With oversized hardware,  up to1000 mg of THC, up to 500 mg of CBG, and some the highest quality distillate out there, this jumbo daily-driver is one hell of a road trip",
+        "price": "$46.98 CAD",
+        "sku": "CNB-09507513",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "2 grams",
+        "thc_amount": "50.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1694372082/x5enlxkccbaipdpcnhkj.png"
+        ],
+        "category": "Vapes"
+      },
+      {
+        "name": "BOXHOT 1000 Alien OG 1.2 g Prefilled Vape Cartridge",
+        "description": "BOXHOT PRESENTS Alien OG, a 1.2g 510 threaded vape, featuring a colossal 1000mg of THC and some of the purest cannabis distillate available on the market. This extraterrestrial monster blasts you with gas, earthy and lime flavours on the inhale, and leaves you with a fruity and pine exhale. All Boxhot vapes are manufactured with exclusive, oversized hardware, making them optimized for big, full hits. Better yet, all BOXHOT vapes are produced with industry-leading CO2 extraction and refining processes, and feature an entourage of expertly infused premium strain-specific terpenes. All BOXHOT vape carts now work with auto-draw batteries. Device not included.",
+        "price": "$37.16 CAD",
+        "sku": "CNB-09504025",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1.2 grams",
+        "thc_amount": "83.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1709261930/kyhgbloezfupqlgkcl9l.webp"
+        ],
+        "category": "Vapes"
+      },
+      {
+        "name": "BOXHOT 1000 Cherry Kush 1.2 g Prefilled Vape Cartridge",
+        "description": "BOXHOT presents Cherry Kush, a 1.2g 510 threaded vape, featuring a colossal 1000MG of THC and some of the purest cannabis distillate available on the market. This tasty titan vape hits big with maraschino cherry flavour, and is complimented with a deep, woody and recognizable Kush flavour. All BOXHOT vapes are manufactured with exclusive oversized hardware, making them optimized for big, full hits. Better yet, all BOXHOT vapes are produced with industry-leading CO2 extraction and refining processes, and feature an entourage of expertly infused premium strain-specific terpenes.  All BOXHOT vape carts now work with auto-draw batteries. Device not included.",
+        "price": "$37.16 CAD",
+        "sku": "CNB-09504312",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "1.2 grams",
+        "thc_amount": "83.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1657040001/myhs061x0yblim2vrbec.jpg"
+        ],
+        "category": "Vapes"
+      },
+      {
+        "name": "BOXHOT Bubba Fruit 1.2 g Prefilled Vape Cartridge",
+        "description": "BOXHOT RETRO PRESENTS: Bubba Fruit, a 1.2 g 510-threaded vape boasting up to 1000 mg of THC and some of the purest cannabis distillate available on the market. Pop this bubba in your mouth and taste the nostalgic burst of fruity flavour. With fresh, tropical flavours and a hint of pineapple, this taste is gonna moooove ya. All BOXHOT vapes are manufactured with exclusive, oversized hardware, making them optimized for big, full hits. Better yet, all BOXHOT vapes are produced with industry-leading CO2 extraction and refining processes and feature an entourage of expertly infused premium strain-specific terpenes.",
+        "price": "$37.16 CAD",
+        "sku": "CNB-09508170",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1.2 grams",
+        "thc_amount": "83.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1693241866/o03a7vds4txaqbu4nwl0.jpg"
+        ],
+        "category": "Vapes"
+      },
+      {
+        "name": "Spinach Pink Lemonade 1.2 g Prefilled Vape Cartridge",
+        "description": "Get that summertime, thirst-quenching experience in one delicious vape. It's a summer that never ends with our Spinach Pink Lemonade 1.2g vape, and we're not sorry about it. Inspired by the strain Pink Lemonade, which has a Lemon Skunk and Purple Kush lineage, these sweet raspberry and refreshing lemonade flavour notes will have you ready for any park hang or patio lounge with friends. With the finest cannabis extract and aerosol tested vape carts, we've leveled up our potency to sunshine level strength with up to 1000 mg per cart. Which means bigger hits and bigger flavour. Our rich CO2 extract is cold-filtered at sub-zero temps before it is distilled 4x to ensure consistency and deliver pure consistent quality, time and time again.",
+        "price": "$34.97 CAD",
+        "sku": "CNB-03408184",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "1.2 grams",
+        "thc_amount": "83.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686850990/jcmxhilghdajrgd0xqxr.jpg"
+        ],
+        "category": "Vapes"
+      },
+      {
+        "name": "Spinach Blueberry Dynamite 1.0 g Prefilled Vape Cartridge",
+        "description": "Hold on tight, friends! This vape is dynamite. Blueberry Dynamite draws inspiration from our legendary Blueberry and cultivar lineage of Thai and Purple Thai. Linalool and caryophyllene bring out the seriously sweet and fruity flavours. Our Spinach exclusive made with a proprietary cold-filtered extract distilled four times at sub-zero temperatures brings out consistency and bursts of flavour. Compatible with 510 thread devices. Device not included.",
+        "price": "$31.63 CAD",
+        "sku": "CNB-03405291",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "98.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1701974963/l1n1rtgecjaumg4d3cnx.jpg"
+        ],
+        "category": "Vapes"
+      },
+      {
+        "name": "Spinach Strawberry Slurricane 1.2 g Prefilled Vape Cartridge",
+        "description": "A hurricane level of flavour is coming. The Spinach Strawberry Slurricane 1.2g Vape is inspired by the strain Slurricane, which has a lineage tracing to Purple Punch and Do-si-do. This vape's flavour experience takes you on a whirlwind ride in the sky of fruity tastes, and with 1.2g of the finest cannabis extract, we're bringing the storm with THC levels of up to 1000mg per cart. With our optimized aerosol mass tested vape tech, you'll get bigger hits and bigger flavour. Our rich CO2 extract is cold-filtered at sub-zero temps before it is distilled 4x to ensure consistency and deliver pure consistent quality, time and time again.",
+        "price": "$34.97 CAD",
+        "sku": "CNB-03408186",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "1.2 grams",
+        "thc_amount": "83.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686850990/ogsz37hsfity961sobfo.jpg"
+        ],
+        "category": "Vapes"
+      },
+      {
+        "name": "Spinach Pineapple Paradise 1g Prefilled Vape Cartridge",
+        "description": "Inspired by our Pineapple Paradise cultivar, the first puff produces lush and sweet pineapple aromas that fill the air. Crossing Pre-98 Bubba Kush and Sour Diesel is like arriving at your own tropical vacation. Our proprietary cold-filtered extract, distilled four times through sub-zero temperatures ensures flavour and consistency. And nothing says paradise like the rare and ultra-elusive beta-ocimene, putting this Spinach exclusive on an island all its own. Compatible with 510 thread devices. Device not included.",
+        "price": "$31.63 CAD",
+        "sku": "CNB-03405288",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "98.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1710784478/ac40riifapdtzfbxhee2.png"
+        ],
+        "category": "Vapes"
+      },
+      {
+        "name": "Good Supply Purple Monkey 1g Prefilled Vape Cartridge",
+        "description": "Purple Monkey, that funky monkey. You'll go ape for smooth, sweet grape in a hard-hitting, high-potency THC distillate that's 100 per cent plant-based terpenes, no monkeying around. Good Vapes from Good Supply. Compatible with 510 Thread devices. Device not included.",
+        "price": "$33.42 CAD",
+        "sku": "CNB-00302308",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "90.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1623780983/tw8prkdnzcw7qcqe4wld.jpg"
+        ],
+        "category": "Vapes"
+      },
+      {
+        "name": "XPLOR Jungle Fruit 1g Prefilled Vape Cartridge",
+        "description": "XPLOR your wild side with Jungle Fruit! Each draw provides an aroma of tropical fruits and grape that will have you going ape. Combined with potent THC extract in a high-grade 510 cartridge to provide novince and experienced consumers something new to explore.",
+        "price": "$25.30 CAD",
+        "sku": "CNB-12207474",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "93.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1754681345/fz6r3ndazb9wtwx6nx2p.png"
+        ],
+        "category": "Vapes"
+      },
+      {
+        "name": "XPLOR Rainbow Razz 1g Prefilled Vape Cartridge",
+        "description": "XPLOR Rainbow Razz 1g Prefilled Vape Cartridge",
+        "price": "$25.30 CAD",
+        "sku": "CNB-12209457",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "90.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1700060693/uvof4ua1w32jmridw0lo.jpg"
+        ],
+        "category": "Vapes"
+      },
+      {
+        "name": "XPLOR Red Hawaiian 1g Prefilled Vape Cartridge",
+        "description": "XPLOR a powerful punch blast with Red Hawaiian. An enticing blend of fruit punch flavours to remind you of your favourite kool red quenchers. Combined with potent THC extract in a high-grade 510 cartridge to provide both novice and experienced users something new to explore. Device not included.",
+        "price": "$25.30 CAD",
+        "sku": "CNB-12206456",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "93.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1754681605/ajm7ssxd14vxnvlqh4rk.png"
+        ],
+        "category": "Vapes"
+      },
+      {
+        "name": "XPLOR Beast Berry 1g Prefilled Vape Cartridge",
+        "description": "XPLOR the beast within with Beast Berry! The explosion of blueberry, raspberry gummy flavours will transport your taste buds to new dimensions. Combined with potent THC extract and a high grade 510 cartridge to give you something new to xplor!",
+        "price": "$25.30 CAD",
+        "sku": "CNB-12210756",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "93.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1729715297/e63q8uupcf1ebdxcmcdl.jpg"
+        ],
+        "category": "Vapes"
+      },
+      {
+        "name": "Jonny Chronic Tropical Smoothie 1g Prefilled Vape Cartridge",
+        "description": "Tropical Smoothie by Jonny Chronic is a Sativa-dominant strain with 88-94% THC and minimal CBD. Made with THC distillate and botanical terpenes, Tropical Smoothie is dominant in Limonene, Myrcene, and Bisabolol providing a sweet tropical aroma. Greentank makes Jonny Chronic cartridges which are compatible with most generic 510-threaded batteries. Tropical Smoothie should be stored in a cool dry place in the upright position when not in use.",
+        "price": "$31.63 CAD",
+        "sku": "CNB-08608729",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "90.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1705505337/sdmzuflvs96gomxqyilz.jpg"
+        ],
+        "category": "Vapes"
+      },
+      {
+        "name": "Tribal Triple Burger Live Resin 1g Prefilled Vape Cartridge",
+        "description": "Tribal's Triple Burger Live Resin Vape Cart has one ingredient, our fresh frozen Triple Burger flower (Larry OG X GMO Cookies). Its calyxy, gasoline scented flowers are something any connoisseur will lust after. Its intense fuel aroma gives way to an equally strong gas flavour in its smoke. Hints of skunk, rubber, and cheese are also present, with a hint of sweetness. We utilize a cryogenic extraction process that preserves the profile of the flower and offers one of the highest levels of purity by preferentially extracting the cannabinoids, terpenes, and flavonoids. In-house grown flowers, extracted to high quality standards set with previous SKUs, paired with a high quality Ascera cartridge, offered at competitive pricing.",
+        "price": "$46.98 CAD",
+        "sku": "CNB-16808691",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "76.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1696962961/s3wnfmvp9a4nhr0px4ku.jpg"
+        ],
+        "category": "Vapes"
+      },
+      {
+        "name": "Good Supply Pineapple Express 1g Prefilled Vape Cartridge",
+        "description": "All aboard, Pineapple Express is now available in Good Supply Cartridges. This iconic cannabis strain hits hard in extract form with an unmistakable tropical flavour. If you're looking for a no-nonsense vaping experience, it doesn't get any better than this. Pure cannabis, cured then extracted with C02, purified into distillate and combined with plant derived terpenes for pure and clean cannabis flavour. Just the good stuff. Compatible with 510 Thread devices only. Device not included.",
+        "price": "$28.91 CAD",
+        "sku": "CNB-00302307",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "90.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1623780981/iisw12shvzc8kdw41duo.jpg"
+        ],
+        "category": "Vapes"
+      },
+      {
+        "name": "Weed Me Max Liquid Diamond Watermelon Mint 1g Prefilled Vape Cartridge",
+        "description": "Liquid Diamond Watermelon Mint is a hybrid blend 510 thread standard vape cartridge. This high potency Liquid Diamond vape features a sweet and refreshing watermelon flavour on the inhale with a rush of cool mint on the exhale. Experience the sweet and refreshing flavours of summer with Weed Me MAX!",
+        "price": "$45.47 CAD",
+        "sku": "CNB-04310895",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "96.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1735063913/ocv2kzkq0hi8ucttulup.jpg"
+        ],
+        "category": "Vapes"
+      }
+    ],
+    "total_in_catalog": 60
+  },
+  "Disposable Vapes": {
+    "slug": "disposable-vape",
+    "products": [
+      {
+        "name": "Back Forty Peach Lemonade 0.95g Disposable Vape Pen",
+        "description": "Our new all-in-one vape hardware is designed to put the Back Forty in the palm of your hand. With a 0.95g fill, compact design, and rechargeable battery, it's the perfect balance between function and format. Now available in peach lemonade, this bold twist on a timeless peach classic delivers a sweet, sun-soaked peachy experience with a lemony kick that hits just right. Get ready to savour those peachy vibes in every puff.",
+        "price": "$34.82 CAD",
+        "sku": "CNB-04109450",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "0.95 grams",
+        "thc_amount": "95.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1700060682/gsd74kvdt5ilk3hgdipl.jpg"
+        ],
+        "category": "Disposable Vapes"
+      },
+      {
+        "name": "frootyhooty All-In-One Poppin Peach Live Rosin 1g Disposable Vape Pen",
+        "description": "Massive explosions of fruity terpene infused distillate flavour with a LIVE ROSIN AMPLIFIED full spectrum experience! Why choose when you can have the best of both worlds?",
+        "price": "$44.91 CAD",
+        "sku": "CNB-16709488",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "87.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1724375758/yzodo1lr8mtjrmj1ismm.webp"
+        ],
+        "category": "Disposable Vapes"
+      },
+      {
+        "name": "White Freeze all in one vape",
+        "description": " it's the perfect balance between function and format. White Freeze is a nostalgic sweet treat.",
+        "price": "$38.64 CAD",
+        "sku": "CNB-04110754",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "95.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1728496159/zvjbuft5cfvnj0ykkajt.jpg"
+        ],
+        "category": "Disposable Vapes"
+      },
+      {
+        "name": "(ness) Iced  Peachy Mango Liquid Diamonds Disposable Vape 1g",
+        "description": "Picture a roadside fruit stand where juicy mangoes, tropical citrus fruits and fuzzy peaches are being sliced up just for you. Take that flavour to go with the -ness Peachy Mango all-in-one 1g vape! Sativa-dominant and made with liquid diamonds and botanical terpenes, its all the delicious fruity flavour, plus high THC in a convenient cart and battery combo. A tropical escape in your pocket. Explore Your -ness",
+        "price": "$35.50 CAD",
+        "sku": "CNB-02911683",
+        "flower_type": "Sativa Dominant",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "97.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1742241403/wdxziam0slfjluidduos.jpg"
+        ],
+        "category": "Disposable Vapes"
+      },
+      {
+        "name": "Boxhot Dragon's Breath 1g Disposable Vape Pen",
+        "description": "BOXHOT EXOTIC PRESENTS: Dragon's Breath, a 1.0 g all-in-one vape featuring a colossal dose of THC and some of the purest cannabis distillate available on the market. Having this mystical sativa beast with you is the only way to go on a quest, with a powerful blast of dragon fruit complemented by notes of skunk and tropical fruits. All Highlighters are equipped with rechargeable micro-USB technology, which means you won't run out of juice before you run out of juice.",
+        "price": "$38.66 CAD",
+        "sku": "CNB-09510823",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "92.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1753213003/yrmewnyayozwbamwdxoy.jpg"
+        ],
+        "category": "Disposable Vapes"
+      },
+      {
+        "name": "Lunch Berry Bomb 1.2g Disposable Vape",
+        "description": "Catch a flavour break with Berry Bomb, our 1.2g disposable Indica vape. Jam packed with an explosive and surprising combination of berry flavours, you might even say it's the bomb.",
+        "price": "$32.94 CAD",
+        "sku": "CNB-14912196",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "1.2 grams",
+        "thc_amount": "83.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1755104383/ocsicejcrsskl5pikgbl.png"
+        ],
+        "category": "Disposable Vapes"
+      },
+      {
+        "name": "BOXHOT Highlighter Red Head OG 1g Disposable Vape",
+        "description": "BOXHOT PRESENTS: Red Head OG, a 1.0 g sativa all-in-one vape featuring a colossal dose of THC and some of the purest cannabis distillate available on the market. All tang and no fizzle makes this cran-crazed monster a tasty boy, runnin' wild with a sour citrus sidekick. All Highlighters are equipped with rechargeable USB-C technology, which means you won't run out of juice before you run out of juice.",
+        "price": "$38.66 CAD",
+        "sku": "CNB-09511646",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "92.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1759948948/i4xu8isgebcerrcwjkd7.jpg"
+        ],
+        "category": "Disposable Vapes"
+      },
+      {
+        "name": "Trippy Sips Peach High-Alive Gulps THC:CBG 2g Disposable Vape",
+        "description": "Trippy Sips' 2g Gulps offer big flavour and big clouds in a discreet, palm-sized, all-in-one-vape. Our innovative crinkle straw mouthpiece cools the vapour to give you bigger, better pulls every time. And it's rechargeable so you'll have clouds for days with 2g of Trippy Sips' potent, but well balanced THC:CBG:CBD formulation. Enjoy this vape with the refreshing taste of ripe peaches and exotic tropical fruits in our Peach High Alive flavour.",
+        "price": "$46.31 CAD",
+        "sku": "CNB-09510824",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "2 grams",
+        "thc_amount": "50.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1759948888/uq9ju1ughuhixkko2dzs.jpg"
+        ],
+        "category": "Disposable Vapes"
+      },
+      {
+        "name": "Lunch Frozen Melonade 1.2g Disposable Vape Pen",
+        "description": "Delicious chill energy is all you will be getting from this behemoth of flavour. Frozen Melonade  is a 1.2g disposable sativa vape that tastes like a beach vacation 3 hours in to pool time, right as 2nd lunch is about to hit. We're serving up a tasty lemon slush flavours with a side of melon squares at just the right amount of THC to keep the good times rolling. All in a convenient portable format that you know the squad will want to get a taste of. But hey, this meal is big enough to be served family style. LUNCH - it's what's on the menu.",
+        "price": "$29.84 CAD",
+        "sku": "CNB-14910082",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "1.2 grams",
+        "thc_amount": "83.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1761149742/zonvva0uh2yxbcmripcw.jpg"
+        ],
+        "category": "Disposable Vapes"
+      },
+      {
+        "name": "Sticky Greens The Twizz Liquid Diamond 0.95g Disposable Vape",
+        "description": "The classic twisted taste of red cherries and strawberries, tangled together like vines. This 0.95g, THC distillate AIO is blended with liquid diamonds for maximum potency and divine flavour. Enjoy it now in a slim, discreet, and rechargeable palm-sized disposable vape.",
+        "price": "$40.68 CAD",
+        "sku": "CNB-01012273",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "0.95 grams",
+        "thc_amount": "92.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1762363342/bd2znte5jneec0uz4cnl.jpg"
+        ],
+        "category": "Disposable Vapes"
+      },
+      {
+        "name": "Lunch Peachy Pina 1g Disposable Vape",
+        "description": "Get away from the hive and dive into Peachy Pina. A perfect marriage of sweet, juicy peach rings and sun-soaked pineapple... with a little splash of sweet citrus to spice things up. Tropical flavours with a kick on the go. Whenever, wherever. What's not to love?",
+        "price": "$30.88 CAD",
+        "sku": "CNB-14913105",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "95.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1763673911/so3h5nj56pofrrlkr7h1.jpg"
+        ],
+        "category": "Disposable Vapes"
+      },
+      {
+        "name": "Trippy Sips Strawnana Freeze Liquid Diamond 0.95g Disposable Vape Pen",
+        "description": "The taste of smooth banana and sweet, tangy strawberries have blended together for an unforgettable smoothie-inspired flavour, in this potent liquid diamond all-in-one vape.",
+        "price": "$39.12 CAD",
+        "sku": "CNB-01012838",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "0.95 grams",
+        "thc_amount": "92.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1766442297/y5hkm02nftkjvzfyk5zd.jpg"
+        ],
+        "category": "Disposable Vapes"
+      },
+      {
+        "name": "Tweed Sour Raspberry Liquid Diamond 0.95g Disposable Vape",
+        "description": "Experience the electrifying fusion of bold raspberry with a sour kick in every puff.  These new palm-style \r<br>devices are loaded with features for user controlability to enhance \r<br>your experience. Features like, variable voltage and 10 second pre-heat. \r<br>Made with liquid diamonds",
+        "price": "$38.66 CAD",
+        "sku": "CNB-00612852",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "0.95 grams",
+        "thc_amount": "95.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1766442258/ev7syqapqd8snb5ggw3r.jpg"
+        ],
+        "category": "Disposable Vapes"
+      },
+      {
+        "name": "Spinach Pineapple Coconut Liquid Diamonds 1g Disposable Vape",
+        "description": "Spinach PUFFERZ isn't just a vape, but a fun, multi-sensory experience stuffed into one puffy device. Puff, Puff, don't pass on this all-in-one vape that's designed to delight your senses and deliver bigger, and more potent hits thanks to our liquid diamonds infusion. We've dialled up the flavour and the design so that each time you sesh, you're puffing in style. \r<br>\r<br>You don't need to speak French to know this vape is the 'creme de la creme.' Grab a sweet, creamy, poolside treat that you can't resist with the Spinach PUFFERZ Pineapple Coconut all-in-one vape. Grab your shades and chill out at the cabana with a smile on your face after that first puff. Inspired by a strain with a LA Kush CK and Coco Milk lineage, enjoy hints of vanilla, citrus and a whipped-up potency at 98.1% THC.",
+        "price": "$34.81 CAD",
+        "sku": "CNB-03413132",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "98.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1767805671/liijcgrhvmzejgemizxu.jpg"
+        ],
+        "category": "Disposable Vapes"
+      },
+      {
+        "name": "Tweed Gorilla Berry Grape Liquid Diamonds 0.95g Disposable Vape",
+        "description": "Elevate your vaping experience with Tweed Gorilla Berry Grape Liquid Diamonds Palm Style All-In-One Vape. This powerhouse is not just a vape; it's your ticket to a grape-escape",
+        "price": "$38.66 CAD",
+        "sku": "CNB-00612295",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "0.95 grams",
+        "thc_amount": "93.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1770229808/t8p8rwe06oksgezxj9cf.jpg"
+        ],
+        "category": "Disposable Vapes"
+      },
+      {
+        "name": "Spinach Sour Blue Razz Liquid Diamonds 1g Disposable Vape",
+        "description": "Spinach PUFFERZ isn't just a vape, but a fun, multi-sensory experience stuffed into one puffy device. Puff, Puff, don't pass on this all-in-one vape that's designed to delight your senses and deliver bigger, and more potent hits thanks to our liquid diamonds infusion. We've dialled up the flavour and the design so that each time you sesh, you're puffing in style. \r<br> \r<br>Your tastebuds will rejoice as you take a hit of the Spinach PUFFERZ Sour Blue Razz all-in-one vape. Juicy blasts of blue raspberry flavour notes come through on that first hit, making for a memorable and familiar taste experience. Let those fruity flavour notes and aromas fill the air thanks to inspiration by a strain with a Blue CKS and Mendobreath lineage. Sour and fruity flavours plus the pure gas potency at 98.1% THC, equals one awesome puff.",
+        "price": "$34.81 CAD",
+        "sku": "CNB-03413133",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "98.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1770229760/zn5ajp7uxn8vxbvkm23l.jpg"
+        ],
+        "category": "Disposable Vapes"
+      },
+      {
+        "name": "Back Forty Mango Fuzz BOOSTED 1.2g Disposable Vape",
+        "description": "Meet Back Forty BOOSTED: our All-In-One vape, now with an extra twist. Mango Fuzz is a tropical knockout - ripe mango up front with a splash of juicy peach on the finish.\r<br>Slide it into Boost Mode for bigger clouds, bolder flavour, and a sesh that goes the extra mile. You set the pace - go big, or don't - it's your trip. With a compact design, ceramic coil, and rechargeable battery, it's perfect for exploring the natural wonders of the Back Forty.",
+        "price": "$38.12 CAD",
+        "sku": "CNB-05213747",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "1.2 grams",
+        "thc_amount": "83.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1773165408/aoykuel7urvh5augvw7m.jpg"
+        ],
+        "category": "Disposable Vapes"
+      },
+      {
+        "name": "Standard Issue Bing Cherry 1g Disposable Vape",
+        "description": "Wild. Tart. Classic Cherry.\r<br>Bing Cherry brings sweet fruit, hints of floral and that essential tangy finish. Ripe for the picking in a portable, discreet and all-around dependable all-in-one vape. \r<br>\r<br>Cannabis ready to consume - whenever you need it.  That's Standard Issue.  Stripped of excess, honed to essentials, and designed to keep pace - not for show, but for real life.  Consistent, dependable, and ready when you are. Standard Issue: everything you need, nothing you don't.",
+        "price": "$34.31 CAD",
+        "sku": "CNB-06113836",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "92.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1773165337/nz6rfc1q5hxfhaazhw3h.jpg"
+        ],
+        "category": "Disposable Vapes"
+      },
+      {
+        "name": "Ripped Blueberried Liquid Diamond 1g Disposable Vape",
+        "description": "Get Blueberried! This indica all-in-one vape bursts with juicy blueberry flavour and sky-high potency. It's packed with ultra-pure Liquid Diamonds extract, delivering a rip-roaring 94-98% THC. From the first puff to the last, this vape is built to get you RIPPED.",
+        "price": "$34.01 CAD",
+        "sku": "CNB-04313831",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "98.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1773165373/g6cn3sji0hujm7ifg03i.jpg"
+        ],
+        "category": "Disposable Vapes"
+      },
+      {
+        "name": "Standard Issue Peach 1g Disposable Vape",
+        "description": "Peach. Sweet and simple.\r<br>Juicy nectar, orchard fresh and no need to wait until summer. Peach season is in-hand with a portable, discreet and all-around dependable all-in-one vape.\r<br>\r<br>Cannabis ready to consume - whenever you need it.  That's Standard Issue.  Stripped of excess, honed to essentials, and designed to keep pace - not for show, but for real life.  Consistent, dependable, and ready when you are. Standard Issue: everything you need, nothing you don't.",
+        "price": "$34.31 CAD",
+        "sku": "CNB-06113837",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "92.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1773165314/b0otk6ulsuiclefigleo.jpg"
+        ],
+        "category": "Disposable Vapes"
+      }
+    ],
+    "total_in_catalog": 23
+  },
+  "Flower": {
+    "slug": "flower",
+    "products": [
+      {
+        "name": "1964 - Organic Comatose 3.5g Dried Flower - Indica",
+        "description": "Comatose is a heavy Kush and one of Canada's most popular legacy strains. This indica-dominant flower is reported to be a cross of OG Kush and another unknown indica. Comatose has dense, resinous flowers that produce high levels of THC and earthy, citrusy fragrances.",
+        "price": "$36.89 CAD",
+        "sku": "CNB-05504182",
+        "flower_type": "Indica Dominant",
+        "in_stock": true,
+        "size": "3.5 grams",
+        "thc_amount": "28.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1651604779/civli5e1a9uiu5pdda2h.jpg"
+        ],
+        "category": "Flower"
+      },
+      {
+        "name": "San Rafael '71 - Electric Honeydew - 3.5g Dried Flower - Hybrid",
+        "description": "Electric Honeydew by San Rafael '71 is a premium, high-THC hybrid strain with unique genetics, bred from Girl Scout Cookies x 91 OG Krypt Melon. Electric Honeydew's flavour profile features strong notes of gas, melon, and pine. The flower is characterized by dense, dark green buds with flashes of bright orange pistils. Cultivated under the highest quality standards, all of our premium dried flower is hang-dried, and carefully finished and bottled by hand. Each jar includes a humidity packet for freshness.",
+        "price": "$23.99 CAD",
+        "sku": "CNB-00406077",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "3.5 grams",
+        "thc_amount": "23.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1670959349/oblhclleerwwuzxg1od8.jpg"
+        ],
+        "category": "Flower"
+      },
+      {
+        "name": "Back Forty - Mandarin Cookies - 3.5g Dried Flower - Sativa",
+        "description": "Life's a little sweeter in the back forty and you won't want to wait for dessert to give our Mandarin Cookies a try! This sativa-dominant banger pulls a tangy citrus flavour with a hint of sweet nuttiness on the exhale. A cross of the classic Cookies strain and Mandarin Sunset, with some major limonene, it's all you'll need when the sun goes down.",
+        "price": "$21.02 CAD",
+        "sku": "CNB-05204848",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "3.5 grams",
+        "thc_amount": "27.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1651604771/xryx7brr8ytqvu5vfqax.jpg"
+        ],
+        "category": "Flower"
+      },
+      {
+        "name": "Redecan Animal Rntz 3.5g Dried Flower",
+        "description": "Animal Runtz is an indica dominant strain that is the result of primarily crossing Animal Cookies and Runtz. True to its lineage, Animal Runtz has a fruity tartness along with a sweet and sour aroma informed by high levels of caryophyllene, limonene, trans-ocimene and alpha bisabolol. Sporting dense tight buds, this potent strain achieves remarkable THC levels between 30-37%. Animal Runtz by Redecan is improved through conscientious care and attention given to each plant through every stage of growth and harvested at its peak, expertly cured and hand trimmed to ensure the highest level of quality.",
+        "price": "$23.95 CAD",
+        "sku": "CNB-03107355",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "3.5 grams",
+        "thc_amount": "31.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1674486938/duv4sbll0hy4aatmkjop.jpg"
+        ],
+        "category": "Flower"
+      },
+      {
+        "name": "Grand Daddy Purps 3.5g Dried Flower",
+        "description": "With grape power comes grape responsibility. Thankfully that responsibility is crushing some Grand Daddy Purps, a powerhouse indica with over 20% THC and grape and berry aromas. It's like giving your taste buds a purple nurple, thanks to the dominant caryophyllene, pinene and humulene terps. You'll want to cosplay as a grape jelly sandwich after you've laid eyes on this sweet frosty purple treat that's dappled in orange hairs. Complex aromas and compact buds await from this famous indica cross of Mendo Purps, Skunk and Afghanistan. You down with GDP? Good.",
+        "price": "$19.92 CAD",
+        "sku": "CNB-00306073",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "3.5 grams",
+        "thc_amount": "27.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1673369939/epikhh92iuqiijxoiy2s.jpg"
+        ],
+        "category": "Flower"
+      },
+      {
+        "name": "Sweet Notes 14g Dried Flower",
+        "description": "Sweet Notes is an Indica dominant blend that provides a fruit forward candy-like sweetness taste and aroma. Parcel Delivers.",
+        "price": "$53.30 CAD",
+        "sku": "CNB-05206086",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "14 grams",
+        "thc_amount": "30.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1709262027/vruoxidlpzcclpssmk76.webp"
+        ],
+        "category": "Flower"
+      },
+      {
+        "name": "BC Bounty 28g Dried Flower",
+        "description": "BC Bounty from The Original Fraser Valley Weed Co. A bulk, rotating ounce of expertly grown quality dried flower. Greenhouse-grown in abundance in BC's finest growing region, the Fraser Valley.",
+        "price": "$76.70 CAD",
+        "sku": "CNB-04008053",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "28 grams",
+        "thc_amount": "27.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1703186895/lsn0zr0bt639lw9plbo7.jpg"
+        ],
+        "category": "Flower"
+      },
+      {
+        "name": "Redecan Animal Rntz 14g Dried Flower",
+        "description": "Animal Runtz is an indica dominant strain that is the result of primarily crossing Animal Cookies and Runtz. True to its lineage, Animal Runtz has a fruity tartness along with a sweet and sour aroma informed by high levels of caryophyllene, limonene, trans-ocimene and alpha bisabolol. Sporting dense tight buds, this potent strain achieves remarkable THC levels between 30-37%. Animal Runtz by Redecan is improved through conscientious care and attention given to each plant through every stage of growth and harvested at its peak, expertly cured and hand trimmed to ensure the highest level of quality.",
+        "price": "$71.90 CAD",
+        "sku": "CNB-03107354",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "14 grams",
+        "thc_amount": "31.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1695154795/tn6hx4p97aoqkonth2yh.jpg"
+        ],
+        "category": "Flower"
+      },
+      {
+        "name": "Hubble Haze 7g Dried Flower",
+        "description": "Witness the celestial wonders with Hubble Haze, the Hybrid 7g dried flower that unveils the universe's hidden beauty. Gaze through the haze as this meticulously grown strain takes you on an interstellar journey. Explore a cosmic garden of flavors and aromas, while basking in the gentle embrace of relaxation. Let Hubble Haze elevate your senses and transport you to the far reaches of the cosmos, where tranquility and inspiration converge in perfect harmony.",
+        "price": "$46.98 CAD",
+        "sku": "CNB-13808488",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "7 grams",
+        "thc_amount": "34.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1706895169/blf22tkoyvlv5hrvidi2.jpg"
+        ],
+        "category": "Flower"
+      },
+      {
+        "name": "Event Horizon 3.5g Dried Flower",
+        "description": "Step into the gravitational pull of Event Horizon, the Hybrid 3.5g dried flower that unveils the mysteries of the universe. Immerse yourself in a cosmic experience as you explore the flavors and aromas of this meticulously cultivated strain. Journey beyond the boundaries of ordinary consciousness and enter a realm where relaxation and inspiration merge. Let Event Horizon be your guide as you venture into the abyss, embracing the cosmic energy that awaits within each bud.",
+        "price": "$27.14 CAD",
+        "sku": "CNB-13808985",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "3.5 grams",
+        "thc_amount": "35.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1708029138/uxzugh9ekokqxtdtrx29.jpg"
+        ],
+        "category": "Flower"
+      },
+      {
+        "name": "Pineapple Express 7g Dried Flower",
+        "description": "For the discount smoker looking for something different, Potluck is a new take on the 'value ounce' -- featuring whole-flower pouches designed for mixing and matching your way to an ounce. Potluck is available in Indica, Sativa, Hybrid 7g options. The word pot-luck appears in the 16th century English work of Thomas Nashe, and used to mean 'food provided for an unexpected or uninvited guest, the luck of the pot'. Potluck dinners are events where the attendees bring a dish to a meal - a different meal. Potluck Sativa with Pineapple Express is a classic sativa strain  made by crossing Trainwreck with Hawaiian. This strain packs a punch to your palate with bright citrus notes infused with pineapple and earthy pine, thanks to the terpenes of caryophyllene, limonene and pinene.",
+        "price": "$35.15 CAD",
+        "sku": "CNB-12304885",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "7 grams",
+        "thc_amount": "25.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1765737449/lb1zn4q6vneydd2ezt5m.webp"
+        ],
+        "category": "Flower"
+      },
+      {
+        "name": "Black Jelly 14g Dried Flower",
+        "description": "Black Jelly by San Rafael '71 is a premium, indoor-grown strain developed from Alien Cake 3030 genetics. What makes this sativa so special is its one-of-a-kind aroma of licorice and anise with hidden notes of sweet fruit. Its dense buds come impressive in size and shape with eye-catching green and orange hues, topped with a coat of sparkling trichomes. Black Jelly is hang-dried, hand-finished, and carefully hand-bottled with an included humidity pack.",
+        "price": "$78.26 CAD",
+        "sku": "CNB-00409898",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "14 grams",
+        "thc_amount": "28.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1720898287/zfxenkto83fvhnktsvq5.jpg"
+        ],
+        "category": "Flower"
+      },
+      {
+        "name": "1964 Blue Dream 3.5g Dried Flower",
+        "description": "It doesn't get more classic than this. Our Blue Dream, a staple cultivar for Rubicon since the early days of legalization, is making the transition to 1964. This legendary Sativa has a mouth-watering blueberry smell that is love at first sniff. This versaitile cultivar can be enjoyed any time of day, by novice and experienced consumers alike!",
+        "price": "$33.41 CAD",
+        "sku": "CNB-05509792",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "3.5 grams",
+        "thc_amount": "18.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1717609432/gt9tylgtctm0tjxgifhp.jpg"
+        ],
+        "category": "Flower"
+      },
+      {
+        "name": "Cherry Bomb 3.5g Dried Flower",
+        "description": "Cherry Bomb from Jonny Economy is a high-THC, sativa-dominant hybrid strain that produces dense, light green buds with golden-orange pistils and a thick frosting of trichomes. Cherry Bomb's lineage is complex, featuring parents like OG Kush, Tangerine Dream, and a Hawaiian sativa landrace strain. Cherry Bomb plants are grown in small batches outside and cultivated in South Western Ontario before they are hang-dried, slow-cured, delicately hand-trimmed, and hand packaged.",
+        "price": "$20.88 CAD",
+        "sku": "CNB-08609068",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "3.5 grams",
+        "thc_amount": "27.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1720034122/rwtr8ii67rglaiyhlvct.jpg"
+        ],
+        "category": "Flower"
+      },
+      {
+        "name": "Gastro Pop 3.5g Dried Flower",
+        "description": "Gastro Pop is a high THC Indica dominant Hybrid of Apples & Banana X Grape Gasoline.\r<br>\r<br>Delivering a super sweet and sugary berry grape flavour, with hints of sour citrus and fresh tree fruits.\r<br>\r<br>The buds are dense with beautiful frosty trichomes.\r<br>\r<br>Cultivated by a FOUR54 Micro Cultivation partner using living soil.",
+        "price": "$33.61 CAD",
+        "sku": "CNB-11109715",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "3.5 grams",
+        "thc_amount": "31.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1720034200/b4awifspmclgfolgmk1v.jpg"
+        ],
+        "category": "Flower"
+      },
+      {
+        "name": "1964 Stinky Pinky 7g Dried Flower",
+        "description": "Meet Stinky Pinky - the newest classic legacy cultviar from 1964. Our take on the legendary Pink Kush is coated in sugary trichomes and stinks of sweet, kushy gas that we can't get enough of.",
+        "price": "$57.43 CAD",
+        "sku": "CNB-05510463",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "7 grams",
+        "thc_amount": "29.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1724964398/tpdxi54wakiy1zu8tnqk.jpg"
+        ],
+        "category": "Flower"
+      },
+      {
+        "name": "Bubble Up 3.5g Dried Flower",
+        "description": "Pushing the envelope, that's what we're known for. Like saying grown-up things around Grandma. Watch out! If she hear you, you getting them dirty words washed out your mouth. \r<br>Introducing Bubble Up, by Tribal. (Zoap x Greasy Runtz, Breeder Exotic Genetix) One of the most unique strains that we've brought to market, Bubble up leaves your mouth with a champagne-like effervescent sensation, a cleanliness that grandma would be proud of. Extra sticky flowers, fresh, clean scent, and effects to remember. Bubble up is ready to scrub in!",
+        "price": "$27.14 CAD",
+        "sku": "CNB-16810374",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "3.5 grams",
+        "thc_amount": "29.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1738705457/xtaj1mjcqa9h48zolm2o.jpg"
+        ],
+        "category": "Flower"
+      },
+      {
+        "name": "BC Purple Kush 7g Dried Flower",
+        "description": "Versus BC Purple Kush is an indica-dominant flower that delivers authentic grape flavours with sweet and earthy notes.",
+        "price": "$34.89 CAD",
+        "sku": "CNB-05108610",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "7 grams",
+        "thc_amount": "25.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1693241866/qsmme2j0jygv6c7faozu.jpg"
+        ],
+        "category": "Flower"
+      },
+      {
+        "name": "Frost'd Flakes 7g Dried Flower",
+        "description": "Thanks to the crystalline trichomes that coat this strain, Frost'd Flakes is doubly-aptly-named in homage to its parent strains. Crossed between Cereal Milk and MAC 1, this indica variety showcases tightly grown, pale green flowers with a smattering of violet accents. Its taste and aroma are nostalgia-inducing, with its subtly sweet, fruity notes being reminiscent of fruity cereals.  Frost'd Flakes suggests its own snack pairings and with its 7g format, our VIP's may need to stock up.",
+        "price": "$50.60 CAD",
+        "sku": "CNB-15611041",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "7 grams",
+        "thc_amount": "31.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1742241368/nqf1wao4zdi5s3itktqo.jpg"
+        ],
+        "category": "Flower"
+      },
+      {
+        "name": "Neon Sunshine 3.5g Dried Flower",
+        "description": "Like driving a classic Corvette down Hwy 101 from Malibu to Venace beach. Stereo up, roof down. Nothing but sand, surf, and some of that, Neon Sunshine! Introducing Tribal's Neon Sunshine. Created by legendary breeder Exotic Genetix, Neon Sunshine is Zkittles x Falcon 9. Sweet & tangy flavours meet vibrant & frosty flowers... the true California dream!",
+        "price": "$27.13 CAD",
+        "sku": "CNB-16810373",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "3.5 grams",
+        "thc_amount": "29.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1743526935/k7ubufgllhpamvvcbork.jpg"
+        ],
+        "category": "Flower"
+      }
+    ],
+    "total_in_catalog": 56
+  }
+}

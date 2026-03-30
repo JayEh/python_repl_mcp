@@ -1,0 +1,622 @@
+{
+  "Milled Flower": {
+    "slug": "milled-flower",
+    "products": [
+      {
+        "name": "OG Rootbeer",
+        "description": "",
+        "price": "$31.33 CAD",
+        "sku": "CNB-01013319",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "25.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1766442223/mvcntgwgkzxzhmnu8thi.jpg"
+        ],
+        "category": "Milled Flower"
+      },
+      {
+        "name": "Pop N' Pour Bubble Trubble 3.5g Milled Flower",
+        "description": "3.5g of freshly ground sticky sweet indica popping with sugary bubble gum aromas. Fluffy, sticky goodness packed in a pop top tube with a humidity pack to keep things super easy and extra fresh. Just shake, pop n' pour. Super Toast. Always Ready.",
+        "price": "$17.75 CAD",
+        "sku": "CNB-04013328",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "3.5 grams",
+        "thc_amount": "28.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1771439402/ucciialwaxusx2bjh5sf.jpg"
+        ],
+        "category": "Milled Flower"
+      },
+      {
+        "name": "Pop N' Pour Strawnana 3.5g Milled Flower",
+        "description": "Pop n' pour it. 3.5g of freshly ground potent sativa nugs flavour-charged with a classic combo of strawberry and banana. Fluffy, sticky ground flower with all the flavour and none of the mess. Packed in a convenient tube to lock in freshness. Always ready to pour right into your bowl or paper.",
+        "price": "$17.75 CAD",
+        "sku": "CNB-04009089",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "3.5 grams",
+        "thc_amount": "27.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1700060676/lsi0hvig9a7biq1nqan3.jpg"
+        ],
+        "category": "Milled Flower"
+      }
+    ],
+    "total_in_catalog": 3
+  },
+  "Pre-Rolls": {
+    "slug": "pre-rolls",
+    "products": [
+      {
+        "name": "Solei - Free Slims - 10x0.4g Pre-Rolls - Sativa",
+        "description": "CBD dominant flower, that's flexible enough for any opportunity. Savour flavour with the long and tight roll that allows you to treat your senses with these casual sungrown pre-rolls and their musky and spicy aromas.",
+        "price": "$16.69 CAD",
+        "sku": "CNB-00306675",
+        "flower_type": "CBD",
+        "in_stock": true,
+        "size": "4 grams",
+        "thc_amount": "8.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1702925597/vqrfzcwmzp0iue6hupi6.jpg"
+        ],
+        "category": "Pre-Rolls"
+      },
+      {
+        "name": "Station House - Pink Kush - 1x0.5g Pre-Roll - Indica",
+        "description": "Classic Station House pre-rolls made from whole flower Pink Kush. Pink Kush is a  indica known for its bright bud with vibrant pink hairs and a frosting of trichomes. It has hints of sweet vanilla and a candy perfume - Pink Kush is a legendary strain. Precisely weighed and machine rolled for an ideal, even burn. Packed with a humidity device to extend freshness. Conveniently packed in our six-pack, so you can always have some around. Quality cannabis, everyday fares.",
+        "price": "$4.89 CAD",
+        "sku": "CNB-12304692",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "1/2 gram",
+        "thc_amount": "28.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1691337013/pwy4ppejlsxksvbwssry.avif"
+        ],
+        "category": "Pre-Rolls"
+      },
+      {
+        "name": "Station House - Blue Dream - 1x0.5g Pre-Roll - Sativa",
+        "description": "Classic Station House pre-rolls are made from whole flower Blue Dream - a strong sativa that comes from crossing Blueberry and Haze. Blue Dream offers crisp, fresh and energizing aromas of berries, citrus and herbs. Machine rolled and packed just right for the perfect burn, every time. Precisely weighed and machine-rolled for an ideal, even burn. Quality cannabis, everyday fares.",
+        "price": "$4.89 CAD",
+        "sku": "CNB-12306729",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "1/2 gram",
+        "thc_amount": "25.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1691116836/wxbhglrjya6yfqjmoca5.png"
+        ],
+        "category": "Pre-Rolls"
+      },
+      {
+        "name": "Piff - Maui Wowie 2 x 1.0 g Pre-Rolls",
+        "description": "Just the mention of Maui Wowie to some brings back memories, to others we only know it as the parent to some of the most potent sativas on the market today. Hints of spice and fruit poke through a herbaceous back note, giving this high energy sativa a profile you can't help but recognise. Each package contains two hand rolled 1 gram joints, meaning you're prepared for whatever life throws at you.",
+        "price": "$9.49 CAD",
+        "sku": "CNB-08507888",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "2 grams",
+        "thc_amount": "29.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1712460540/bfosute1gqgskomilnbo.jpg"
+        ],
+        "category": "Pre-Rolls"
+      },
+      {
+        "name": "Wappa 10 x 0.4g Pre-rolls",
+        "description": "Redees by Redecan are an unparalleled pre-roll experience that just got even more convenient. The Redecan King Pack offers your favourite Redecan strains, pre-rolled in our signature cigarette-style packaging, and sealed in packs to guarantee freshness. Thoughtfully designed for personal use at 0.4g, Redees by Redecan are rolled with all bud, no shake.",
+        "price": "$21.91 CAD",
+        "sku": "CNB-03104152",
+        "flower_type": "Indica Dominant",
+        "in_stock": true,
+        "size": "4 grams",
+        "thc_amount": "21.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1702924764/wucu77kzomildthvtqct.jpg"
+        ],
+        "category": "Pre-Rolls"
+      },
+      {
+        "name": "Piff - Cali Kush 2 x 1g Pre-Rolls",
+        "description": "Cali Kush is a true classic. The parent to many of today's modern kush genetics, it still holds its own in delivering a great bang for your buck. The earthy, grassy notes are backed up with anise and pine, and come together to create a smooth creamy smoke, with a special hit of nostalgia. \r<br>Each package contains two hand rolled 1 gram joints, meaning you're prepared for whatever life throws at you.",
+        "price": "$9.49 CAD",
+        "sku": "CNB-08507291",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "2 grams",
+        "thc_amount": "29.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1698859186/kk468d5daqgir64dde7k.jpg"
+        ],
+        "category": "Pre-Rolls"
+      },
+      {
+        "name": "Powdered Donuts 3 x 0.5g Pre-Rolls",
+        "description": "Powdered Donuts is an indica-dominant hybrid made by crossing Orange Cookies and Jet Fuel Gelato. It has a very strong THC potency potential and exhibits a tangy aroma of sweet citrus. This light minty green coloured flower showcases the taste of sweet fruity citrus. The cannabis is milled and then filled into light-weight paper cones with a paper mouth piece.",
+        "price": "$17.09 CAD",
+        "sku": "CNB-04303033",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "1.5 grams",
+        "thc_amount": "29.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1701975270/ysmoj4lbcfhy7d0c7cgf.png"
+        ],
+        "category": "Pre-Rolls"
+      },
+      {
+        "name": "Banana OG 10 x 0.35g Pre-Rolls",
+        "description": "Settle in for a mellow, tropical, slow-burn with the delightful Hybrid that is Banana OG. Packing a potent punch, these slim, machine-rolled joints offer big hits of flavour and an even burn. This blissed-out cross between Banana Kush and OG Kush is perfect for kicking back with your toes in the warm sand for a breezy beachfront session. Take a trip, and explore the Back Forty.",
+        "price": "$22.13 CAD",
+        "sku": "CNB-05206901",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "3.5 grams",
+        "thc_amount": "30.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1670959309/q1ur3ki50eabnasfpx6d.jpg"
+        ],
+        "category": "Pre-Rolls"
+      },
+      {
+        "name": "Twd. Indica 1 x 1g  Pre-Roll",
+        "description": "These indica pre-rolls are THC-dominant and ready to use, right out of the package. Good wd. No extras.",
+        "price": "$5.98 CAD",
+        "sku": "CNB-00600284",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "21.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1706206889/xizdb5zwqfpillvwbnpz.jpg"
+        ],
+        "category": "Pre-Rolls"
+      },
+      {
+        "name": "Tweed Quickies Chemsicle 10 x 0.35g Pre-Rolls",
+        "description": "Tweed Chemsicle is a sativa strain with high THC and minimal amounts of CBD. Its creamy, spicy, and earthy flavour notes derive from its 91K and Chemdawg lineage",
+        "price": "$20.87 CAD",
+        "sku": "CNB-00608473",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "3.5 grams",
+        "thc_amount": "24.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1703168938/mstbvdme9btpvis5suhq.jpg"
+        ],
+        "category": "Pre-Rolls"
+      },
+      {
+        "name": "Thumbs Up Sativa 2 x 1.0 g Pre-Rolls",
+        "description": "Thumbs Up is keeping things simple with this two-pack of 1g Pre-Rolls.",
+        "price": "$9.41 CAD",
+        "sku": "CNB-04307882",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "2 grams",
+        "thc_amount": "29.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1706893916/z6zd8gyicrmw7wfmrupi.jpg"
+        ],
+        "category": "Pre-Rolls"
+      },
+      {
+        "name": "Thumbs Up Indica 2 x 1.0 g Pre-Rolls",
+        "description": "Thumbs Up is keeping things simple with this two-pack of 1g Pre-Rolls.",
+        "price": "$9.53 CAD",
+        "sku": "CNB-04307881",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "2 grams",
+        "thc_amount": "34.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686851006/htgendjykpgomxsjqar0.jpg"
+        ],
+        "category": "Pre-Rolls"
+      },
+      {
+        "name": "WTF Strawberry 3 x 0.5g Pre-Rolls",
+        "description": "Introducing our latest addition to the cannabis world - the delectable 'WTF(What The Fruit) Strawberry' Created from a blend of (Grandpa's Breath x Tangie), this Sativa-dominant strain is the result of 12 months of meticulous pheno-hunting by our expert Master Grower. The goal was to uncover a unique and potent characteristic that could be consistently replicated through clones, and boy did we succeed!\r<br>\r<br>With an extra potent profile, our WTF Strawberry boasts a luscious, creamy strawberry aroma paired with a refreshing citrusy flavor that will leave you craving more. Its effects are equally impressive, providing heightened awareness and a gentle, euphoric relaxation that gradually eases your body into a state of pure bliss - all without draining your energy.\r<br>\r<br>We take great pride in our careful cultivation process, ensuring that each batch is slowly hang-dried for up to 14 days and hand-trimmed to preserve the precious trichomes. Our minimum 1-month curing process further maximizes the potency of this strain, resulting in a product that is truly a cut above the rest.",
+        "price": "$17.38 CAD",
+        "sku": "CNB-13109286",
+        "flower_type": "Sativa Dominant",
+        "in_stock": true,
+        "size": "1.5 grams",
+        "thc_amount": "29.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1710457302/aewvsjnndufmdmlsn4iy.jpg"
+        ],
+        "category": "Pre-Rolls"
+      },
+      {
+        "name": "Pink Lemonade 7 x 0.5g Pre-Rolls",
+        "description": "Pink Lemonade Pre-Rolls by 1Spliff - the perfect blend of 2 craft-grown cannabis strains carefully selected and expertly blended to deliver a unique and unforgettable smoking experience. Crafted with the utmost care and attention to detail, our connoisseur blended Pre-Rolls are unlike anything you've tried before. Our team of expert growers has perfected the art of cultivating two specially selected strains, resulting in a perfectly balanced and deliciously flavoured smoke. Expect a sugar-sweet first puff with hints of orange and cotton candy to follow. Indulge in the perfect balance of taste and potency with Pink Lemonade Pre-Rolls by 1Spliff.",
+        "price": "$22.93 CAD",
+        "sku": "CNB-10609277",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "3.5 grams",
+        "thc_amount": "27.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686850995/qsyusjvkridge0c3ybdo.jpg"
+        ],
+        "category": "Pre-Rolls"
+      },
+      {
+        "name": "Acapulco gold 3 x 0.5g Pre-Rolls",
+        "description": "Acapulco Gold Reefers from Jonny Chronic is a potent old-school sativa strain that produces big beautiful buds that glisten with trichome-covered leaves and copper-orange pistils. Acapulco Gold is a landrace that originates from Central America and is dominant in terpinene, caryophyllene, myrcene. Acapulco Gold plants are grown with the utmost care in small batches before they are hang dried,  hand-trimmed, cured before being milled, hand twisted and packaged fresh for you to enjoy.",
+        "price": "$11.85 CAD",
+        "sku": "CNB-08606291",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "1.5 grams",
+        "thc_amount": "22.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1754680752/msbyjmevknxfzg45krzt.webp"
+        ],
+        "category": "Pre-Rolls"
+      },
+      {
+        "name": "Animal Face 3 x 0.5g Pre-Rolls",
+        "description": "Animal Face is an ultra potent, flavour sativa that packs a punch. Our version of Animal Face was selected out of 100 different phenos, not only for its high potency and terpene profile, but also because we love the unique flavours of lemon and Cake. Carmel pre-rolls are made with whole flower, never trim. Each pre-roll is hand filled, hand twisted and packaged in our premium glass tube.",
+        "price": "$19.29 CAD",
+        "sku": "CNB-09804634",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "1.5 grams",
+        "thc_amount": "30.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1754681251/n9kxb7buruafmzqqqwns.jpg"
+        ],
+        "category": "Pre-Rolls"
+      },
+      {
+        "name": "Wes' Coast Kush 3 x 0.5g Pre-Rolls",
+        "description": "MTL's Cannabis Wes' Coast Kush  is an indica dominant strain. The flower is a light coloured green with purple undertones covered in trichomes. The flavour is packed with sweet, earthy, and kush taste with a  gassy finish.",
+        "price": "$17.74 CAD",
+        "sku": "CNB-15606295",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "1.5 grams",
+        "thc_amount": "30.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1710860235/zogafcp61wgptsq2z6lp.jpg"
+        ],
+        "category": "Pre-Rolls"
+      },
+      {
+        "name": "Sky Rockets 20 x 0.4g Pre-Rolls",
+        "description": "Get ready to launch your day with 'Sky Rockets,' a dynamic set of 20 Sativa Pre-Rolls each weighing 0.4g. These Pre-Rolls are like fuel for your creativity, igniting your mind with a burst of energy and focus. Whether you're an artist seeking inspiration or simply looking to elevate your mood, 'Sky Rockets' are your ideal companions. Reach for the stars and soar to new heights with each puff.",
+        "price": "$52.20 CAD",
+        "sku": "CNB-13809130",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "8 grams",
+        "thc_amount": "31.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1717608835/kfmjmk7z7ixbsvwg0wrq.jpg"
+        ],
+        "category": "Pre-Rolls"
+      },
+      {
+        "name": "Royal Collection Redees 70 x 0.4g Pre-Rolls",
+        "description": "Redees by Redecan are an unparalleled pre-roll experience that just got even more convenient. The Redecan King Pack offers 1oz of your favourite Redecan strains, pre-rolled in our signature cigarette-style packaging, and sealed in packs of 10 to guarantee freshness. Thoughtfully designed for personal use at 0.40g for an even burning experience, Redees by Redecan are rolled with all bud, no shake. Each Redecan King Pack contains 70 Redees and is now available in a mixed Redees Variety pack containing Wappa, Cold Creek Kush & Black Cherry Punch.",
+        "price": "$115.95 CAD",
+        "sku": "CNB-03105373",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "28 grams",
+        "thc_amount": "23.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1657039962/bqlywmmdjwxkukscykbm.jpg"
+        ],
+        "category": "Pre-Rolls"
+      },
+      {
+        "name": "Dank Sinatra 2 x 1g Pre-Rolls",
+        "description": "Dank Sinatra is an indica hybrid created through the magical pairing of LA Affie and Hashplant. This cultivar has a signature spicy, gas-like, and earthy aroma that it's renowned for. The earthy aroma of Dank Sinatra is defined by its' sharp, distinct hash-like notes from its' Hashplant lineage.  This strain boasts intense gas and diesel notes that complement the sweet, cookie funk undertones of its' predecessor, LA Affie. You haven't had gas hit like this, grab that today to Fly to the Moon.",
+        "price": "$19.30 CAD",
+        "sku": "CNB-13509994",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "2 grams",
+        "thc_amount": "29.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1754681896/ug5nokgpc1wbdrrwrhma.jpg"
+        ],
+        "category": "Pre-Rolls"
+      }
+    ],
+    "total_in_catalog": 86
+  },
+  "Infused Pre-Rolls": {
+    "slug": "infused-pre-rolls",
+    "products": [
+      {
+        "name": "Big Shiny Popz Mixer Pack 5 x 0.5g Crushable Infused Pre-Rolls",
+        "description": "Vox Popz is excited to introduce its taster mixed pack of Crushable Pre-Rolls.  The power of flavour at your finger tips.  Each pre-roll comes loaded with a bead of pure flavour embeded in the filter.  Simply pinch and crush to pop off and take your joint to the next level.  We made pre-roll multi-packs even more accessible. So why not combine the best of both? Discover our core flavour line with bonus new crushable flavours, soon to be your newest go-to.",
+        "price": "$32.43 CAD",
+        "sku": "CNB-06108354",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "2.5 grams",
+        "thc_amount": "40.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1693241862/u2kpcl2uexjedobdcbtz.jpg"
+        ],
+        "category": "Infused Pre-Rolls"
+      },
+      {
+        "name": "Fully Charged Party Pack 3 x 0.5g Infused Pre-Rolls",
+        "description": "We're throwing a party for your senses with our infused pre-roll multipack. The Spinach Fully Charged Party Pack is a combination of nostalgic, sweet, and refreshing infused pre-rolls ready to turn up the volume at 35%+ Total THC per pre-roll thanks to the finest, cold-filtered, cannabis extract and confetti-like kief coating.  Hop on the sugary sweet ride with Fully Charged Cotton Dandy Kush or taste the icy fresh flavours of Fully Charged Rocket Icicle. And the party doesn't have to stop when you've got a Fully Charged Peach Punch in your back pocket either.",
+        "price": "$20.92 CAD",
+        "sku": "CNB-03409586",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1.5 grams",
+        "thc_amount": "40.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1703168919/ohlvzqrtjb9zclnaeg66.jpg"
+        ],
+        "category": "Infused Pre-Rolls"
+      },
+      {
+        "name": "Fully Charged Rocket Icicle 5 x 0.5g Infused Pre-Rolls",
+        "description": "Be ready to soar over the moon with an infused pre-roll that's made with high-quality, high potency cold-filtered cannabis extract and dusted in kief from the cosmos reaching 35%+ Total THC. Inspired by a strain with a Jet Fuel OG and Face Off OG lineage, Spinach Fully Charged Rocket Icicle infused pre-rolls are a delicious combination of flavour notes, with cherry and blueberry making sure you get to the end of that mission after each and every hit.",
+        "price": "$32.86 CAD",
+        "sku": "CNB-03409581",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "2.5 grams",
+        "thc_amount": "40.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1703168919/y6logti1hfsqprmpyzci.jpg"
+        ],
+        "category": "Infused Pre-Rolls"
+      },
+      {
+        "name": "Blue Lobster 60's+ 3 x 0.5g Dbl Infused Pre-Rolls",
+        "description": "Dab Bods Blue Lobster Dbl Infused Pre Rolls invite you to join the over 60's Club! This 3 pack of 0.5g double infused pre rolls feature the wavy and extremely potent strain of Blue Lobster. Take a deep dive into a world of blueberry candy with a dash of grape. With a glistening diamond/resin mixture paired with cannabis terpenes these little creatures are a formulation instigated by our legendary and classic Resin Infused Pre-Rolls (IYKYK). Extremely terpy and one of the most powerful to date. WARNING - THC levels over 60%",
+        "price": "$37.64 CAD",
+        "sku": "CNB-05010285",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1.5 grams",
+        "thc_amount": "62.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1726173472/b4rx3jdqjhbmvcmnznm7.webp"
+        ],
+        "category": "Infused Pre-Rolls"
+      },
+      {
+        "name": "Galactic Burger 3 x 0.6g Infused Pre-Rolls",
+        "description": "Tribal Galactic Burger Infused Prerolls. Open the package and you'd swear that you could put these in your vehicles gas tank and it'd work. Galactic Burger Infused Prerolls are a blend of two of our most potent stains for effects and aromas (Galactic Runtz x Triple Burger), we first mill down whole buds to a precise consistency. Then we mix the strains together, add in BHO live resin produced from each strain and roll them up in a convenient 0.6g preroll that comes in a 3-pack. Great for when you're looking for that 'One and done!'",
+        "price": "$28.72 CAD",
+        "sku": "CNB-16809540",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "1.8 grams",
+        "thc_amount": "39.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1693241856/aahds8hct6ngkpcjhh8c.jpg"
+        ],
+        "category": "Infused Pre-Rolls"
+      },
+      {
+        "name": "Shufflez Sativa 2 x 0.5g Diamond Infused Pre-Rolls",
+        "description": "Get ready, tastebuds- VoxPopz Diamond-Infused Pre-Rolls know how to crank it all the way up! With dialed-in terpene blends and a whopping 40% THC, these pre-rolls hit extra loud. Press play and turn up the volume with VoxPopz!",
+        "price": "$14.90 CAD",
+        "sku": "CNB-06111592",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "40.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1740101918/zwivfqtxcuzukfqtntlt.webp"
+        ],
+        "category": "Infused Pre-Rolls"
+      },
+      {
+        "name": "Shufflez Indica 2 x 0.5g Diamond Infused Pre-Rolls",
+        "description": "Get ready, tastebuds- VoxPopz Diamond-Infused Pre-Rolls know how to crank it all the way up! With dialed-in terpene blends and a whopping 40% THC, these pre-rolls hit extra loud. Press play and turn up the volume with VoxPopz!",
+        "price": "$14.90 CAD",
+        "sku": "CNB-06111591",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "40.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1740101878/u42dmrj7nfpgbg98sciz.webp"
+        ],
+        "category": "Infused Pre-Rolls"
+      },
+      {
+        "name": "Pineapple Express 2 x 0.5g Infused Pre-Rolls",
+        "description": "Go frost yourself with BOXHOT Pineapple Express Diamond Doobies infused half-gram pre-rolls, a monster monsoon of pineapple flavour with a tropical citrus twist to carry you away. This iced-out sativa duo is infused with a terp-boosted liquid diamond blend then coated in a layer of crushed diamonds to deliver a massive hit of potency and flavour. Bling bling, baby.",
+        "price": "$18.78 CAD",
+        "sku": "CNB-09511044",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "42.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1746633224/urfwxaf74dcbmcm92mwq.jpg"
+        ],
+        "category": "Infused Pre-Rolls"
+      },
+      {
+        "name": "Red Jasper 3 x 0.5g Liquid Diamond Infused Blunts",
+        "description": "SMOKEABLE ART with a touch of romance! These gorgeous Rose Petal Pre-rolls are Hand-Crafted and infused with Raspberry Chocolate Temptation Diamonds. The fire element crystal, RED JASPER is known to increase one's level of PASSION and sexual vibrancy. These are perfect for LOVERS to share to spice things up.",
+        "price": "$26.10 CAD",
+        "sku": "CNB-20810737",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1.5 grams",
+        "thc_amount": "36.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1748363985/b0ns2eidg46ogkg1u04q.jpg"
+        ],
+        "category": "Infused Pre-Rolls"
+      },
+      {
+        "name": "Frosted Icicles Iced Grapes 5 x 0.5g Diamond Infused Pre-Rolls",
+        "description": "Back Forty's Frosted Icicles are infused pre-rolls coated in a layer of THCa diamonds, the perfect blend of potency, aroma, and flavour in expertly rolled cones. Iced Grape is a cool twist on the classic purple, with notes of sweet grape and cooling ice.",
+        "price": "$39.18 CAD",
+        "sku": "CNB-04111463",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "2.5 grams",
+        "thc_amount": "40.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1756313629/idwczsln1an5nejro4xr.jpg"
+        ],
+        "category": "Infused Pre-Rolls"
+      },
+      {
+        "name": "Fully Charged Fruit Surge Mixer Pack 3 x 0.5g Infused Pre-Rolls",
+        "description": "'The power of fruity flavours and electrified vibes in this mixer pack will blow your mind! The Spinach Fully Charged Fruit Surge Mixer Pack has three unique infused pre-rolls filled with sweet, refreshing, and fruity tastes to kick any session into high gear.\r<br>\r<br>These infused pre-rolls push the limits of your tastebuds with over 40%+ Total THC, crafted from premium cannabis extract and finished with a potent, kief-coated exterior. Go into a surreal world with the sweet Mango Dream, or head out to the outer limits with the ultra-fruity Galactic Grape. If you're in the mood for something truly explosive, light the fuse of Blueberry Dynamite.   \r<br>\r<br>Feel the electricity from one end of your session to the other with the Spinach Fully Charged Fruit Surge Mixer Pack. '",
+        "price": "$20.93 CAD",
+        "sku": "CNB-03412178",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1.5 grams",
+        "thc_amount": "40.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1761149828/zjtefoyu6bdyvqo30vgm.jpg"
+        ],
+        "category": "Infused Pre-Rolls"
+      },
+      {
+        "name": "Corner Store Variety Pack 3 x 0.5g Kief Coated Liquid Diamond Infused Pre-Rolls",
+        "description": "Take a trip down to the corner of memory lane. The Corner Store Variety Pack has all the flavours you remember - Blue Shark, Red Razzleberry, and Pink Swirl - each blended into whole flower, mill-infused with liquid THC diamonds, and coated in kief for an extra potent pop.",
+        "price": "$25.06 CAD",
+        "sku": "CNB-09511513",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1.5 grams",
+        "thc_amount": "43.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1761149870/wvyfu5mttt7d8vqd4jre.jpg"
+        ],
+        "category": "Infused Pre-Rolls"
+      },
+      {
+        "name": "Watermelon Wave 1 x 0.5g Infused Pre-Roll",
+        "description": "Introducing Watermelon Wave Infused Singles by Potluck. Explore bold cannabis flavours in our single pre-roll, bursting with tart and fruity notes. Each pre-roll is double infused and coated in kief for galactic flavours.",
+        "price": "$7.79 CAD",
+        "sku": "CNB-12311542",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1/2 gram",
+        "thc_amount": "40.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1762363193/ohu9fythrfms7cejaqco.jpg"
+        ],
+        "category": "Infused Pre-Rolls"
+      },
+      {
+        "name": "Five of Diamonds 5 x 0.5g Kief Coated Liquid Diamond Infused Pre-Rolls",
+        "description": "Five fantastic liquid diamonds-infused pre-rolls in a variety pack you are gonna love. Enjoy Sticky Greens Blue Shark, The Twizz, Island Colada, Iced Mint and Lychee Ice infused pre-rolls.",
+        "price": "$38.66 CAD",
+        "sku": "CNB-09511512",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "2.5 grams",
+        "thc_amount": "40.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1763572463/jq4uejc9mdk36f1tsyph.jpg"
+        ],
+        "category": "Infused Pre-Rolls"
+      },
+      {
+        "name": "Safari Splash 1 x 1g Kief Coated Infused Blunt",
+        "description": "Welcome to the juicy jungle, we got fun and games! Status brings you this high potency liquid diamond infused tropical experience with a beautiful kief coated glass tipped blunt. With the flavour of pure juice sweetness soaking straight to your satisfied speech hole! With a specially designed Blunt wrap and premium flower, you can expect a great and even smoke that you won't be disappointed in!",
+        "price": "$20.57 CAD",
+        "sku": "CNB-20811816",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "39.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1764708391/v7wbimr7qplg83zzbrba.jpg"
+        ],
+        "category": "Infused Pre-Rolls"
+      },
+      {
+        "name": "Cantaloopy Toasters 5 x 0.5g Kief Coated and Distillate Infused Pre-Rolls",
+        "description": "Crank up the toast level with Toasters. Super flavourful and potent kief-coated joints infused with THC distillate and juicy swirls of sweet creamy cantaloupe. Super Toast. Always Ready.",
+        "price": "$31.33 CAD",
+        "sku": "CNB-04012743",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "2.5 grams",
+        "thc_amount": "37.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1764708433/o43qdojzyffruf9ryjpx.jpg"
+        ],
+        "category": "Infused Pre-Rolls"
+      },
+      {
+        "name": "Mixer Pack 3 x 0.5g Diamond Infused Pre-Rolls",
+        "description": "Crank the volume - the Ultra-Infused Mixer Pack is dropping BOLD flavour and 60%+ THC like it's the final act. With 3 diamond-infused pre-rolls, smooth pulls, and electric hits - the mic drop is here.\r<br>\r<br>You read that right. DIAMONDS. G.A. Ultra-Infused Pre-Rolls are made using milled whole flower, dusted in premium kief, boosted with botanical terpenes, and infused with diamonds to deliver our most potent pre-roll yet. Go Higher than ever before with 60%+ THC and the G.A. flavours you love.\r<br>\r<br>Flavours are always on rotation - Check out the latest roster at generaladmission.ca",
+        "price": "$39.54 CAD",
+        "sku": "CNB-06112051",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1.5 grams",
+        "thc_amount": "62.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1764708345/toqephzo9ln1rnlzifro.jpg"
+        ],
+        "category": "Infused Pre-Rolls"
+      },
+      {
+        "name": "Grape Blast 1 x 1g Kief Coated Liquid Diamond Infused Blunt",
+        "description": "Escape to the Grape unknown! Status brings you this high potency liquid diamond infused graptacular experience in a beautifully kief coated glass tipped blunt. With the flavour of extravagant grape that fills you with nostalgic grapey goodness, this blunt will bring a house crashing flavour you won't forget. With a specially designed Blunt wrap and premium flower, you can expect a great and even smoke that you won't be disappointed in!",
+        "price": "$20.57 CAD",
+        "sku": "CNB-20812902",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "38.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1765990644/tj1zjcavveqaovm8hzoy.jpg"
+        ],
+        "category": "Infused Pre-Rolls"
+      },
+      {
+        "name": "Bubble Bubble 1 x 1g Kief Coated Infused Blunt",
+        "description": "Ready to start blowing bubbles! Status brings you this high potency liquid diamond infused poppin experience with a beautiful kief coated glass tipped blunt. With the flavour of wonderfully bursting bubble gum that leaves you smacking your lips! With a specially designed Blunt wrap and premium flower, you can expect a great and even smoke that you won't be disappointed in!",
+        "price": "$20.57 CAD",
+        "sku": "CNB-20811815",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "37.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1765990682/sszblbplownrk3yici8d.jpg"
+        ],
+        "category": "Infused Pre-Rolls"
+      },
+      {
+        "name": "Baby Jeeter Apples and Bananas 3 x 0.5g Infused Pre-Rolls",
+        "description": "Apples and Bananas is a hybrid strain infused with liquid diamond enhanced distillate, botanical terpenes, and coated in kief. It combines fruity sweetness with tropical notes, delivering a bold blend of apple and banana flavours in every hit. The strain's name reflects its playful mix of classic fruit-inspired tastes.",
+        "price": "$30.28 CAD",
+        "sku": "CNB-02913072",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1.5 grams",
+        "thc_amount": "38.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1766442375/o8mq4586ic6echbddvmo.jpg"
+        ],
+        "category": "Infused Pre-Rolls"
+      }
+    ],
+    "total_in_catalog": 25
+  }
+}

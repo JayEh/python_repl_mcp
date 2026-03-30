@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "copilot-python-repl-mcp"
+version = "1.0.0"
+description = "Stateful Python REPL MCP server for VS Code / Copilot"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "mcp>=1.26,<2",
+  "pydantic>=2,<3",
+]
+authors = [
+  {name = "OpenAI ChatGPT"}
+]
+
+[project.scripts]
+copilot-python-repl-mcp = "copilot_python_repl_mcp.server:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+addopts = "-ra"

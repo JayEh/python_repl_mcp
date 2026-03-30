@@ -1,0 +1,64 @@
+# ============================================================================
+# python-repl-mcp requirements.txt - Version-flexible for dependency resolution
+# ============================================================================
+mcp
+pydantic
+
+
+# --------------------------------------------------------------------------
+# CORE DATA STACK - Foundation for any data work
+# --------------------------------------------------------------------------
+numpy                   # Numerical computing (pinned < 2.0 for compatibility)
+pandas                  # DataFrame manipulation, CSV/Excel/time series
+scipy                   # Scientific computing: stats, optimization, signals
+scikit-learn            # Machine learning algorithms
+
+# --------------------------------------------------------------------------
+# VISUALIZATION - Making data interpretable
+# --------------------------------------------------------------------------
+matplotlib              # Essential plotting library
+seaborn                 # Statistical visualizations on top of matplotlib
+plotly                  # Interactive web-based plots
+
+# --------------------------------------------------------------------------
+# DATABASE CONNECTIVITY - Talk to data stores
+# --------------------------------------------------------------------------
+sqlalchemy              # SQL toolkit and ORM for databases
+psycopg2-binary         # PostgreSQL adapter (binary wheel, faster install)
+mysql-connector-python  # MySQL/MariaDB connectivity
+
+# --------------------------------------------------------------------------
+# WEB & API - External services and scraping
+# --------------------------------------------------------------------------
+requests-oauthlib       # OAuth for authenticated APIs (Google, GitHub, etc.)
+beautifulsoup4          # HTML/XML parsing for web scraping
+aiohttp                 # Async HTTP client for concurrent API calls
+
+# --------------------------------------------------------------------------
+# FILE FORMATS - Read/write common data formats
+# --------------------------------------------------------------------------
+pyyaml                  # YAML configuration and data files
+openpyxl                # Excel .xlsx read/write (full feature support)
+python-docx             # Microsoft Word document manipulation
+lxml                    # Fast XML parsing with XPath support
+
+# --------------------------------------------------------------------------
+# TEXT & NLP - Language processing capabilities  
+# --------------------------------------------------------------------------
+nltk                    # Natural Language Toolkit (tokenization, lemmas)
+spacy                   # Production-grade NLP library
+
+# --------------------------------------------------------------------------
+# SYSTEM & UTILITIES - Infrastructure and quality-of-life
+# --------------------------------------------------------------------------
+psutil                  # System/process monitoring, memory/CPU stats
+tqdm                    # Progress bars for loops
+python-dateutil         # Enhanced date parsing ("3 days ago", etc.)
+pydantic                # Data validation and settings management
+
+# --------------------------------------------------------------------------
+# QUALITY OF LIFE - Makes the tool more pleasant to use
+# --------------------------------------------------------------------------
+colorama                # Colored terminal output (cross-platform)
+tabulate                # Pretty-print tables in console
+rich                    # Rich text and beautiful formatting for CLI

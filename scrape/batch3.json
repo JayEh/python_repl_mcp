@@ -1,0 +1,622 @@
+{
+  "Edibles & Solids": {
+    "slug": "edibles-solids",
+    "products": [
+      {
+        "name": "Pearls - Blue Razzleberry 3:1 CBG:THC 5 x 3.5g Soft Chews",
+        "description": "Stay lifted all day long with a burst of bright blueberries, raspberries, and lemons in Pearls Blue Razzleberry. Infused with CBG and THC in an uplifting 3:1 ratio, each sugar-coated gummy has 6 mg of CBG, and 2 mg of THC. Pearls are bursting with natural flavour, and coated in sugar for a sweet treat no matter where you are. Bring them on the go, enjoy them with friends, or indulge in a night in by yourself because Pearls go with everything. 5 gummies per pack.",
+        "price": "$4.91 CAD",
+        "sku": "CNB-04207591",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "17.5 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1657040008/fyf6qkqmi9oy37r924ly.jpg"
+        ],
+        "category": "Edibles & Solids"
+      },
+      {
+        "name": "Twilight Tranquility 25 x 4.5g Soft Chews",
+        "description": "Formulated to pair well with a balanced and calming experience, taken at twilight these CBD+CBN+CBG Soft Chews compliment a restful night. Soothing flavors of pear, plum and lavender blend effortlessly in a delicately sweet midnight-violet soft chew that eases you into your evening routine. 25 soft chews per jar with 20mg of CBD, 5mg of CBN and 5mg of CBG per Soft Chew. Does not contain sugar.",
+        "price": "$37.96 CAD",
+        "sku": "CNB-01006363",
+        "flower_type": "CBD",
+        "in_stock": true,
+        "size": "112.5 grams",
+        "thc_amount": "0.1% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1664456422/tmyjfzontgwvaokzefsa.jpg"
+        ],
+        "category": "Edibles & Solids"
+      },
+      {
+        "name": "Sourz-Pink Lemonade 5 x 5g Soft Chews - B1",
+        "description": "Come for the sun, stay for the fun.\r<br>It's always summertime with Pink Lemonade SOURZ by Spinach and we're not sorry about it. With sweet raspberry and refreshing lemonade flavours, you'll be ready for any park hang or patio lounge with friends. This dual-flavoured soft chew blasted with sour crystals is over-the-top with natural flavours. Enjoy 5 pieces/pack and 10mg THC total.",
+        "price": "$4.79 CAD",
+        "sku": "CNB-03407605",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "25 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1684354876/j93nsteuqxnmt2mbw2nk.jpg"
+        ],
+        "category": "Edibles & Solids"
+      },
+      {
+        "name": "Monjour - Berry Good Day Assorted CBD 30 x 4.5g Soft Chews",
+        "description": "Greet the day and make it your own with a soft chew that contains 20mg CBD per piece. Monjour's vegan chews are available in 30-packs and feature a mix of blueberry, strawberry, and wild berry flavours. These chews are made with CBD isolate and natural flavours.",
+        "price": "$23.24 CAD",
+        "sku": "CNB-01003843",
+        "flower_type": "CBD",
+        "in_stock": true,
+        "size": "135 grams",
+        "thc_amount": "0.1% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1648604027/skuhihi3hbfthl7zzcmv.jpg"
+        ],
+        "category": "Edibles & Solids"
+      },
+      {
+        "name": "Monjour Bare - Blueberry Lemon CBN 4 x 4.5g Soft Chews",
+        "description": "A dreamy blueberry complements lazy lemon with just the right balance, pairing well with a soothing evening. Ease into the night with these delicious soft chews, each containing 20mg CBD, 7.5mg CBN and 2.5mg THC. Non-sugar coated and made with natural flavours, these soft chews pair perfectly with a relaxing and unwinding experience.",
+        "price": "$7.56 CAD",
+        "sku": "CNB-01005124",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "18 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1649191125/w64bajccdalxztmovsqf.jpg"
+        ],
+        "category": "Edibles & Solids"
+      },
+      {
+        "name": "Pearls Blackberry Lemonade 1:1:1 THC:CBD:CBN 5 x 3.5g Soft Chews",
+        "description": "Turn any night into a dream with Blackberry Lemonade Pearls. Infused with equal parts CBN, CBD, and THC, each sugar-coated pearl gives your tastebuds a tart pucker of blackberry lemonade and contains 2 mg of CBN, 2 mg of CBD, and 2 mg of THC. Pearls are bursting with natural flavour, and coated in sugar for a sweet treat no matter where you are. Bring them on the go, enjoy them with friends, or indulge in a night in by yourself because Pearls go with everything. 5 gummies per pack.",
+        "price": "$4.91 CAD",
+        "sku": "CNB-04207590",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "17.5 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1657040008/k8lvvd6ehrsfr0oylklu.jpg"
+        ],
+        "category": "Edibles & Solids"
+      },
+      {
+        "name": "Wyld Real Fruit Strawberry 20:1 CBD 10 x 4g Soft Chews",
+        "description": "Wyld Strawberry Hybrid Enhanced CBD:THC Soft Chews are a 20:1, CBD-dominant 10-pack made sustainably made using real fruit, botanical terpenes and natural flavours. Each Soft Chew contains 20mg CBD and 1mg THC, for a total of 200mg CBD and 10mg THC. All Wyld Soft Chews are packaged in an all-new compostable pouch, and our recipes are formulated by food scientists to provide consistent experiences that taste amazing. Wyld Soft Chews use sunflower lecithin to improve biovailability and onset time and are made to be thermostable up to 60 degrees celcius, with a firm texture that doesn't stick to your teeth. Each Wyld Strawberry Hybrid Enhanced Soft Chew contains 20mg CBD and 1mg THC combined with the terpenes limonene, linalool, alpha-pinene, and beta-pinene for a subtly uplifting experience. Wyld uses carbon neutral manufacturing to support a healthy planet.",
+        "price": "$8.93 CAD",
+        "sku": "CNB-09207184",
+        "flower_type": "CBD",
+        "in_stock": true,
+        "size": "40 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1682522582/pbusdg4hm9gbpfzv9nj5.jpg"
+        ],
+        "category": "Edibles & Solids"
+      },
+      {
+        "name": "Peach Orange 1:1 5 x 5g Soft Chews",
+        "description": "Smash a juicy peach into a succulent orange, then blast it with sour crystals. That's right. We're talking about a dual flavoured explosion called Peach Orange SOURZ by Spinach. These balanced 1:1 THC and CBD soft chews blasted with sour crystals are over the top with natural flavours and colours. With five big S chews per pack, you and your friends can enjoy more SOURZ by Spinach in one sitting with 10mg THC total and 10mg CBD total per pack.",
+        "price": "$4.79 CAD",
+        "sku": "CNB-03403159",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "25 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1623784450/l84mmlgb2zrh3gqdxfgi.jpg"
+        ],
+        "category": "Edibles & Solids"
+      },
+      {
+        "name": "Blue Raspberry Watermelon 5 x 5g Soft Chews",
+        "description": "Sink your teeth into sour then sweet electric blue raspberry and refreshing watermelon deliciousness. This dual flavoured soft chew blasted with sour crystals is over the top with only natural flavours and colours. With five big S chews per pack, you and your friends can enjoy more SOURZ by Spinach in one sitting with 10mg THC total per pack.",
+        "price": "$4.79 CAD",
+        "sku": "CNB-03403162",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "25 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1623784449/dsxaef9nhc152sj1rbfe.jpg"
+        ],
+        "category": "Edibles & Solids"
+      },
+      {
+        "name": "Sourz Strawberry Mango 5 x 5g Soft Chews - Edible",
+        "description": "What happens when you mix luscious strawberry and tropical mango flavours? You get a thundering burst of flavour with Strawberry Mango SOURZ by Spinach. .This dual-flavoured soft chew blasted with sour crystals is over the top with only natural flavours and colours. With five big S chews per pack, you and your friends can enjoy more SOURZ by Spinach in one sitting with 10mg THC total per pack.",
+        "price": "$4.79 CAD",
+        "sku": "CNB-03403163",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "25 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1623784451/hjxfzigjxjbmqyh0bzsw.jpg"
+        ],
+        "category": "Edibles & Solids"
+      },
+      {
+        "name": "Chowie Wowie THC 1 x 16g Milk Chocolate",
+        "description": "Smoooooooth like butttaaahhhh. Every deliciously creamy and smooth Chowie Wowie Milk Chocolate THC package contains one piece of quality milk chocolate with 10mg of THC. Breakable into two servings, it's perfect for sharing. Leveraging 100% THC distillate, Chowie Wowie Milk Chocolate THC provides consistent dosing per serving. Start with 1 square then wait to feel the effects.",
+        "price": "$5.00 CAD",
+        "sku": "CNB-00307579",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "16 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1691500806/ykc1gnfbxz1smlae3ubz.jpg"
+        ],
+        "category": "Edibles & Solids"
+      },
+      {
+        "name": "Back Forty S'Mores 1 x 7.5g Chocolate",
+        "description": "'First, you take the graham' ... actually, scrap that. Back Forty just made s'mores THAT much easier. Back Forty S'mores chocolate is 10mg of pure THC distillate in a single piece of delicious chocolate that combines the flavours of marshmallow, graham crackers and, of course, chocolate. This mouthwatering combination will take you to your very own campfire in the back 40. Always packaged in a resealable foil pouch to make sure your chocolate stays fresh, Back Forty requires no introduction because it already feels familiar with a product suite that fits seamlessly into your day-to-day. Without the need to overthink it, Back Forty provides a better experience for less. Take a trip and explore the Back Forty.",
+        "price": "$3.77 CAD",
+        "sku": "CNB-04103566",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "7.5 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1628724148/phcaesiidz5cm1hc4x76.jpg"
+        ],
+        "category": "Edibles & Solids"
+      },
+      {
+        "name": "Tiger Blood THC 2 x 8g Soft Chews",
+        "description": "Now for something really exotic.  The flavour you love in a whole new way.  Watermelon, coconut, and citrus all wrapped in a sour coating.  Tiger Blood like you've never seen before.",
+        "price": "$5.95 CAD",
+        "sku": "CNB-06107626",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "16 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1686851009/s7tt6dasfuv7xbwjpixq.jpg"
+        ],
+        "category": "Edibles & Solids"
+      },
+      {
+        "name": "Cherry Limeade THC 5 x 3.5g Soft Chews",
+        "description": "Pucker up and get perky with juicy Cherry Limeade THC Pearls. Tart cherry and lime flavours come together, pairing perfectly with 10 mg of THC per package. Bring them on the go, enjoy them with friends, or indulge in a night in by yourself because Pearls go with everything. 5 gummies per pack.",
+        "price": "$4.91 CAD",
+        "sku": "CNB-04208077",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "17.5 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1666641350/ypm3bxokpxvbc49mylng.jpg"
+        ],
+        "category": "Edibles & Solids"
+      },
+      {
+        "name": "Strawberry Melon CBN4:THC1 5 x 3.5g Soft Chews",
+        "description": "Good nights just got better with Strawberry Melon 4:1 CBN/THC Pearls. These gummies contain 40 mg of CBN and 10 mg of THC per package. 5 gummies per pack.\r<br>\r<br>Let your taste buds rejoice with our sugar-coated gummy Pearls, bursting with delicious fruit flavours. Available in a variety of ratios, you can enjoy pearls with CBD, CBG, CBN, and THC. Whether you're at home, on a weekend getaway with your besties, or watching the sunset with that special someone, Pearls go with everything.",
+        "price": "$4.91 CAD",
+        "sku": "CNB-04208078",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "17.5 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1666641350/x9ognfwjxbjreqobcncg.jpg"
+        ],
+        "category": "Edibles & Solids"
+      },
+      {
+        "name": "Pearls-Sour Apple THC 5 x 3.5g Soft Chews",
+        "description": "Stay crisp, cool and collected with Sour Apple Pearls, sugar-coated gummies with a juicy, sour apple flavour that explodes on your tongue. Each gummy contains 2 mg of THC. Pearls are bursting with natural flavour, and coated in sugar for a sweet treat no matter where you are. Bring them on the go, enjoy them with friends, or indulge in a night in by yourself because Pearls go with everything. 5 gummies per pack.",
+        "price": "$4.91 CAD",
+        "sku": "CNB-04207593",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "17.5 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1657040008/iwex94z8czpi9xd8bttq.jpg"
+        ],
+        "category": "Edibles & Solids"
+      },
+      {
+        "name": "Pearls-Pomegranate 4:1 CBD:THC 5 x 3.5g Soft Chews",
+        "description": "Cozy up and wind down with sweet and refreshing Pomegranate Pearls. Infused with CBD and THC in a 4:1 ratio, each sugar-coated pearl contains 8 mg of CBD and 2 mg of THC. Pearls are bursting with natural flavour, and coated in sugar for a sweet treat no matter where you are. Bring them on the go, enjoy them with friends, or indulge in a night in by yourself because Pearls go with everything. 5 gummies per pack.",
+        "price": "$4.91 CAD",
+        "sku": "CNB-04207592",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "17.5 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1657040008/fch1torrgrtarxhhq1qs.jpg"
+        ],
+        "category": "Edibles & Solids"
+      },
+      {
+        "name": "Marionberry CBG 25 x 3.5g Soft Chews",
+        "description": "Bask in a splash of sunshine! The slightly tart and summery sweet flavour of Marionberry CBG Pearls are the perfect compliment to your perfect day with 10mg CBG per piece. Each pack has 25 Pearls for a total of 250mg of CBG!",
+        "price": "$22.35 CAD",
+        "sku": "CNB-04208076",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "87.5 grams",
+        "thc_amount": "1.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1670959323/koofpyyk93tyzkf88krj.jpg"
+        ],
+        "category": "Edibles & Solids"
+      },
+      {
+        "name": "Chowie Wowie Balanced 1 x 16g Milk Chocolate",
+        "description": "Chocolate so smooth it could sell water to a fish. Every creamy and smooth Chowie Wowie Milk Chocolate Balance contains one piece of quality milk chocolate with equal amounts of THC and CBD, 10mg each. Breakable into two servings, it's perfect for sharing. Leveraging 100% THC and CBD distillate, Chowie Wowie Milk Chocolate Balance provides consistent dosing per serving. Start with 1 square then wait to feel the effects.",
+        "price": "$4.92 CAD",
+        "sku": "CNB-00307580",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "16 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1691500804/fyhjpqium7hnonhjlsst.jpg"
+        ],
+        "category": "Edibles & Solids"
+      },
+      {
+        "name": "Peach Mango CBD 25 x 3.5g Soft Chews",
+        "description": "For those who want a high dose of CBD (30mg/piece) in a convenient soft chew AND with the delicious flavour and texture that comes with a Pearl soft chew, this is the product to get. Each pack has 25 Pearls pieces and 750mg of CBD!",
+        "price": "$22.35 CAD",
+        "sku": "CNB-04208075",
+        "flower_type": "CBD",
+        "in_stock": true,
+        "size": "87.5 grams",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1696962963/q4j3xw5f91orzzbj7wus.jpg"
+        ],
+        "category": "Edibles & Solids"
+      }
+    ],
+    "total_in_catalog": 64
+  },
+  "Extracts (Ingested)": {
+    "slug": "extracts-ingested",
+    "products": [
+      {
+        "name": "Frank - CBD100 - 28.4g Oil",
+        "description": "CBD extract in MCT oil. Very high strength at 100mg/g CBD.  Clear, pure, and THC-free. Quality control tested to ensure safety, quality, and consistency. We strive to make CBD products accessible to consumers from all walks of life. Because CBD products shouldn't break the bank. No games, no gimmicks - just top-quality CBD.",
+        "price": "$29.22 CAD",
+        "sku": "CNB-10406634",
+        "flower_type": "CBD",
+        "in_stock": true,
+        "size": "28.4 grams",
+        "thc_amount": "0.1% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1691156352/qfpj0gbvcxtqur60qgvp.png"
+        ],
+        "category": "Extracts (Ingested)"
+      },
+      {
+        "name": "Frank - CBD 50mg x 30 Capsules",
+        "description": "CBD extract in MCT oil packed into easy-to-swallow solftgel capsules. Very high strength at 50mg CBD / cap x 30 caps.  Clear, pure, and THC-free. Quality control tested to ensure safety, quality, and consistency. We strive to make CBD products accessible to consumers from all walks of life. Because CBD products shouldn't break the bank. No games, no gimmicks - just top-quality CBD.",
+        "price": "$20.87 CAD",
+        "sku": "CNB-10405248",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "6.3 grams",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1691155789/hngoq42o9u7xf6c5bjjd.png"
+        ],
+        "category": "Extracts (Ingested)"
+      },
+      {
+        "name": "Penelope 20 mL Oral Spray Oil",
+        "description": "A well-balanced hybrid, this Penelope oil has a piney aroma complemented by notes of citrus fruit.",
+        "price": "$33.17 CAD",
+        "sku": "CNB-00600266",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "20 grams",
+        "thc_amount": "26.3% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1623781928/o4jd7lhkofxxuslelbqq.jpg"
+        ],
+        "category": "Extracts (Ingested)"
+      },
+      {
+        "name": "Gems THC 10 mg x 30 Softgels",
+        "description": "Redecan's Gems are a perfect way to discreetly consume pre-dosed oil. Processed using state-of-the-art CO2 extraction technology, Gems are made with responsibly sourced MCT oil and encased in gelatin capsules that are produced in-house. Redecan's 10:0 Gems contain 9.6mg of THC per capsule.",
+        "price": "$20.88 CAD",
+        "sku": "CNB-03106609",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "9.6 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1664456397/sdsikn39sjswb7kfpt93.jpg"
+        ],
+        "category": "Extracts (Ingested)"
+      },
+      {
+        "name": "Full Spectrum 28.4g CBN+CBD Oil",
+        "description": "NightNight Full Spectrum CBN+CBD Oil contains 10mg per g of CBN, 30mg per g of CBD and no THC, creating a new way to experience the synergistic effects of CBN and CBD in a familiar 30ml tincture format. NightNight's CBN+CBD formulation is combined with pharmaceutical-grade MCT and terpenes, resulting in a full-spectrum functional oil ideal for nighttime use. All NightNight's CBN products are enhanced with CBD and other natural ingredients to create consumer-focused products of unparalleled quality and utility.",
+        "price": "$29.27 CAD",
+        "sku": "CNB-10403525",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "28.4 grams",
+        "thc_amount": "N/A",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1623781167/ljj5m6serkgynsuz1wvw.jpg"
+        ],
+        "category": "Extracts (Ingested)"
+      },
+      {
+        "name": "Sticky Greens Red Razzleberry Liquid Diamonds 1g Prefilled Vape Cartridge",
+        "description": "Red Razzleberry brings a fresh and slightly sour raspberry burst of flavour to the elevated experience of our high potency THC liquid diamond vapes, infused with carefully selected botanical terpenes for enhanced flavour and effect.",
+        "price": "$37.63 CAD",
+        "sku": "CNB-09510127",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "92.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1762364099/s8x1bgqnmcvmbmwnx0ao.jpg"
+        ],
+        "category": "Extracts (Ingested)"
+      },
+      {
+        "name": "CBD Gems 10 mg x 15 Softgels",
+        "description": "Redecan 0:10 Softgels from the Niagara region in Ontario are made from oils that are CO2-extracted from a blend of Redecan's greenhouse-grown cannabis. Each of the 15 Softgels per bottle contains less than 0.5 mg of THC and 10 mg of CBD.",
+        "price": "$10.45 CAD",
+        "sku": "CNB-03104435",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "4.8 grams",
+        "thc_amount": "0.1% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1623784464/vz2a3kto4vswqds48yv9.jpg"
+        ],
+        "category": "Extracts (Ingested)"
+      },
+      {
+        "name": "Gems 10:0 100 x 0.32g Softgels",
+        "description": "More is more with 100 packs of THC Gems. With 10mg of full spectrum THC in each softgel, that's a whopping 1,000mg of full spectrum THC per pack. Nice. They're easy to consume, and consistently dosed. The full spectrum blended cannabis oil is derived from a Co2 extraction process and mixed with a responsibly sourced MCT oil for effects you can depend on.",
+        "price": "$41.78 CAD",
+        "sku": "CNB-00309817",
+        "flower_type": "N/A",
+        "in_stock": true,
+        "size": "32 grams",
+        "thc_amount": "10.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1774378719/zrihgqs0z4ebgxppc4yw.jpg"
+        ],
+        "category": "Extracts (Ingested)"
+      }
+    ],
+    "total_in_catalog": 8
+  },
+  "Concentrates": {
+    "slug": "concentrates",
+    "products": [
+      {
+        "name": "Cuban Linx FSE 1g Full Spectrum Extract",
+        "description": "Tribal's Cuban Linx Live Resin 1g FSE has one ingredient, our fresh frozen Cuban Linx flower (TK Skunk x Trigerian; Breeder: Swamp Boy Seeds). Powerful, stimulating, and loaded with a traditional Haze flavour identical to the flower, now offered as a live resin full spectrum extract. Tribal's Cuban Linx Live Resin 1g FSE delivers an elevated cannabinoid and terpene experience. We utilize a cryogenic extraction process that preserves the profile of the flower and offers one of the highest levels of purity by preferentially extracting the cannabinoids, terpenes, and flavonoids.",
+        "price": "$41.76 CAD",
+        "sku": "CNB-16807767",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "77.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1664456467/ieerzp7sfewjujozxlq2.jpg"
+        ],
+        "category": "Concentrates"
+      },
+      {
+        "name": "Apricot Kush 1.2g Diamonds",
+        "description": "Blast to the future with BOXHOT Apricot Kush Whipped Diamonds, an iconic chart-topper that keeps it fresh -n' fly with rich apricot, a touch of tang, and earthy Kush. Super pure sativa THCa diamonds are converted to a butter-smooth consistency and boosted with botanical terps to deliver a one-two hit of flavour and potency. Add this next-gen heavy hitter to a dab rig and crystal whip them taste buds.",
+        "price": "$31.32 CAD",
+        "sku": "CNB-09511042",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1.2 grams",
+        "thc_amount": "83.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1744213099/dgefvyk7ojvhxfwoezoy.jpg"
+        ],
+        "category": "Concentrates"
+      },
+      {
+        "name": "Peach OG 1.2g Dab Syringe",
+        "description": "BOXHOT PRESENTS: Peach OG in a 1.2 g Disty Dabber, specifically designed with versatility in mind. Dab, infuse, mix or vape it! Featuring a colossal 1000MG of THC, some of the purest cannabis distillate available on the market, and an entourage of expertly infused premium strain-specific terpenes. This sweet beast boasts a candy-like flavour, with a fruity aroma, complimented by a complex profile of earthy undertones that keep you guessing. All BOXHOT dabbers are manufactured with a glass syringe and stainless steel plunger for precision dosing.",
+        "price": "$36.56 CAD",
+        "sku": "CNB-09506624",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "1.2 grams",
+        "thc_amount": "83.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1695154808/itmzej8evdr2udq15hhx.jpg"
+        ],
+        "category": "Concentrates"
+      },
+      {
+        "name": "Strawberry Diesel Disty Dabber 1.2g Distillate Syringe",
+        "description": "BOXHOT PRESENTS: the Strawberry Diesel 1.2 g Disty Dabber, boasting a colossal 1000 mg of THC and some of the purest cannabis distillate available on the market in a versatile format. This well-balanced sativa takes you to the clouds with delightful strawberry flavours complemented by robust notes of gas. \r<br>\r<br>All BOXHOT dabbers are manufactured with a glass syringe and stainless-steel plunger for precision dosing.",
+        "price": "$36.57 CAD",
+        "sku": "CNB-09510838",
+        "flower_type": "Sativa",
+        "in_stock": true,
+        "size": "1.2 grams",
+        "thc_amount": "83.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1750955252/hkqmqpqzp4juy5z7h7yl.jpg"
+        ],
+        "category": "Concentrates"
+      },
+      {
+        "name": "7ACRES Blue Dream 2g Live Resin Hash",
+        "description": "This terpene-rich infusion of live resin delivers a full-body high. Embrace nature with every inhale, wrapping you up in a wave of euphoria.",
+        "price": "$36.54 CAD",
+        "sku": "CNB-00612297",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "2 grams",
+        "thc_amount": "42.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1752081399/ujlj55clokmp8pczaqz2.jpg"
+        ],
+        "category": "Concentrates"
+      },
+      {
+        "name": "Organic Glitter Bomb Cold Cured 1g Live Hash Rosin",
+        "description": "Glitter Bomb Cold Cured Live Bubble Hash Rosin is a premium solventless concentrate made from organically grown, small-batch Glitter Bomb flower. This indica-dominant hybrid is renowned for its exceptional trichome coverage and intricate aroma profile, combining sweet fruit, mild perfume, candy, grapes, and gassy notes.\r<br>\r<br>Our iceless water extraction process operates under freezing temperatures to gently sieve bubble hash within the 72 to 159-micron range, ensuring the highest purity and preservation of the flower's cannabinoids and terpenes. The hash is then delicately pressed using low temperature and pressure through a 25-micron bag, achieving a rosin that retains the plant's full-spectrum essence. Cold curing further enhances the terpene profile, amplifying the rich complexity and depth of flavors.\r<br>\r<br>Crafted for concentrate connoisseurs, this rosin offers a clean, potent, and authentic experience, showcasing our dedication to precision and innovation in solventless extraction.",
+        "price": "$73.12 CAD",
+        "sku": "CNB-22611888",
+        "flower_type": "Indica Dominant",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "74.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1755103536/dyzhmkywfyg0gdttzo90.jpg"
+        ],
+        "category": "Concentrates"
+      },
+      {
+        "name": "BOXHOT Watermelon G 1.2g Whipped Diamonds",
+        "description": "Blast to the future with BOXHOT Watermelon G Whipped Diamonds, a gushing geyser bursting with intense watermelon and subtle fruity notes to leave you flavour-soaked. Super pure THCa diamonds are converted to a butter-smooth consistency and boosted with botanical terps to deliver a one-two indica hit of flavour and potency. Add this next-gen heavy hitter to a dab rig and crystal whip them taste buds",
+        "price": "$31.33 CAD",
+        "sku": "CNB-01012386",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1.2 grams",
+        "thc_amount": "83.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1759949715/ag8dtitj0dmutvabm3ic.jpg"
+        ],
+        "category": "Concentrates"
+      },
+      {
+        "name": "Sticky Bananas x Blood Honey 1g Shatter",
+        "description": "Dive into a euphoric balance of potency and deliciousness with RAD Sticky Bananas x Blood Honey Shatter. An instant classic concentrate boasting tropical and sweet flavour profiles, extracted via hydrocarbon extraction for a potent, solid shatter and a perfect balance of high THC and a great taste. Made using only fresh-frozen flower, this full-spectrum extract is great for dabbing on its own or adding a boost of potency to your pre-rolls.",
+        "price": "$28.16 CAD",
+        "sku": "CNB-07211026",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "79.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1763572423/xabmnyv2vxuau79aalj6.jpg"
+        ],
+        "category": "Concentrates"
+      },
+      {
+        "name": "RAD Peanut Butter Breath 1g Shatter",
+        "description": "Both powerful and potent, Peanut Butter Breath Shatter boasts flavours of PB, vanilla, and just a hint of coffee. Extracted via hydrocarbon extraction for a potent, solid shatter and a perfect balance of high THC and a great taste. Made using only fresh-frozen flower, this extract is great for dabbing on its own or adding a boost of potency to your pre-rolls.",
+        "price": "$28.16 CAD",
+        "sku": "CNB-07213161",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "78.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1764709002/w0pvyhsjwjqzer3r87b0.jpg"
+        ],
+        "category": "Concentrates"
+      },
+      {
+        "name": "Dab Bods Grape Animal 2.0 1g Shatter",
+        "description": "Dab Bods Grape Animal Shatter 2.0 is a premium concentrate that delivers a smooth, satisfying experience. This malleable shatter has been expertly crafted and enhanced with botanical terpenes, boosting its flavor profile with vibrant notes of grape and sweet candy. Whether you're a seasoned dabber or a newcomer, the easy-to-handle consistency and intense flavor will leave your taste buds craving more. Ideal for those seeking a flavorful, potent concentrate, Dab Bods Grape Animal Shatter 2.0 offers a perfect balance of smooth texture and bold, fruity flavor.",
+        "price": "$29.10 CAD",
+        "sku": "CNB-05012289",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "81.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1765990599/yi2dpbirjqqj9vudde6m.jpg"
+        ],
+        "category": "Concentrates"
+      },
+      {
+        "name": "Permafrost Diamonds",
+        "description": "Crack open a cold jar of Endgame Permafrost Diamonds and experience a chillingly potent blast of THC. Boost your smoke by breaking them down and rolling them up or load up your rig",
+        "price": "$29.84 CAD",
+        "sku": "CNB-14913352",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "None",
+        "thc_amount": "86.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1766442333/xdkr9bmwidmrcncw1xbe.jpg"
+        ],
+        "category": "Concentrates"
+      },
+      {
+        "name": "Phant Snowball 2g Diamond Hash",
+        "description": "Wrap yourself in the comforting chill of snowball flavored diamond hash - a coconut-kissed concentrate that brings dessert vibes to the christmas party. It looks like a snowball too!",
+        "price": "$24.52 CAD",
+        "sku": "CNB-21513158",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "2 grams",
+        "thc_amount": "45.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1770229945/qqvcxdphggzymxbhnqck.jpg"
+        ],
+        "category": "Concentrates"
+      },
+      {
+        "name": "Bag O' Hash Purple Cherry Punch 2g Hash",
+        "description": "Presenting Purple Cherry Punch Bag O' Hash! Kief is slow-roasted for 12 hours, then combined with ice water extracted bubble hash, and compressed into a dense 2g brick through modern pressing techniques to deliver an unreal traditional hash experience. Highly malleable but flakey when broken open, add this rich and pungent indica to your roll or bowl for a punch of sweet, grape, and berry aromas and a heavy hit of 45% THC.",
+        "price": "$27.06 CAD",
+        "sku": "CNB-01013166",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "2 grams",
+        "thc_amount": "43.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1771439473/this3toffbyzewzu5ysz.jpg"
+        ],
+        "category": "Concentrates"
+      },
+      {
+        "name": "Astrolab PBB Cold Cured 1g Live Rosin",
+        "description": "Astrolab's PBB Cold Cured Live Rosin delivers rich, roasted flavour, offering a layered aroma of nuttiness, butter, and chestnut. Crafted from the Peanut Butter Breath strain, this jar feels like a hidden relic from deep space-rare, refined, and reserved for true collectors. Pressed from fresh frozen flower and sourced from peak resin glands, PBB is a full-spectrum extract that showcases its terpene profile with precision. Dominated by limonene, caryophyllene, and alpha-pinene, this cold-cured rosin is whipped to a perfect texture, preserving every aromatic layer. With solventless production and obsessive attention to detail, this is rosin for the terp-chasing connoisseur-bold, grounded, and built to anchor your collection.",
+        "price": "$47.00 CAD",
+        "sku": "CNB-16713167",
+        "flower_type": "Hybrid",
+        "in_stock": true,
+        "size": "1 gram",
+        "thc_amount": "73.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1774378909/gdahbc0jc59gmydiqci1.jpg"
+        ],
+        "category": "Concentrates"
+      },
+      {
+        "name": "Lemonberry Kush Disty Dabber 1.2g Distillate Syringe",
+        "description": "BOXHOT PRESENTS: the Lemonberry Kush 1.2 g indica Disty Dabber, boasting a colossal 1000 mg of THC and some of the purest cannabis distillate available on the market in a versatile format. Chillax to the max with this summertime spray of sticky cherry and lemon zest for mega sunbaked vibes. \r<br>\r<br>All BOXHOT dabbers are manufactured with a glass syringe and stainless-steel plunger for precision dosing.",
+        "price": "$36.57 CAD",
+        "sku": "CNB-09510839",
+        "flower_type": "Indica",
+        "in_stock": true,
+        "size": "1.2 grams",
+        "thc_amount": "83.0% THC",
+        "images": [
+          "https://tymber-greenline.imgix.net/get-greenline/image/upload///q_auto,f_auto/v1774378673/uhtqr54xaafqxhzsifpa.jpg"
+        ],
+        "category": "Concentrates"
+      }
+    ],
+    "total_in_catalog": 15
+  }
+}
